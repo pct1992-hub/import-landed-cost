@@ -1,0 +1,20 @@
+# Secrets: never commit the Census API key
+.env
+.env.*
+!.env.example
+
+# Raw downloads are large and can be pulled again with a key
+data/raw/*
+data/load/
+!data/raw/pull_log.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Windows and editors
+desktop.ini
+Thumbs.db
+.vscode/
