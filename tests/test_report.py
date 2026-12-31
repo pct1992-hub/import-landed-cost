@@ -65,12 +65,32 @@ def test_main_statements_are_in_the_report():
         assert words in TEXT, words
 
 
+def test_summary_and_readme_match_the_findings():
+    summary = (ROOT / "report" / "summary.html").read_text(encoding="utf-8")
+    rows = [[plain(c) for c in re.findall(r"<t[dh].*?</t[dh]>", row, re.S)] for row in re.findall(r"<tr.*?</tr>", re.search(r"<table.*?</table>", summary, re.S).group(0), re.S)][1:]
+    freight = {r[0]: r[1:] for r in published("Product", "Ocean | Air")[1:]}
+    exposure = {r[0]: r for r in published("Product", "Freight, Share of Landed Cost")[1:]}
+    assert len(rows) == 12
+    for product, ocean, air, freight_share, duty_share, high_duty in rows:
+        assert [ocean, air] == freight[product] and [freight_share, duty_share, high_duty] == [exposure[product][k] for k in (1, 2, 4)]
+    text, readme = plain(re.search(r"<main.*?</main>", summary, re.S).group(0)), (ROOT / "README.md").read_text(encoding="utf-8")
+    for words in ("nine of", "it was three", "ten of the twelve products", "$35 per kilogram (coffee) to $227 (pasta)", "not endorsed or certified by the Census Bureau"):
+        assert words in text and words in readme, words
+    for words in ("38 of 171", "25% above the forecast", "64% above", "20.3% in October 2025", "0.9% two months later"):
+        assert words in text, words
+    for words in ("18% below the forecast to 25% above it", "24% below to 64% above", "3.3 times", "13 times", "291,108 rows", "1,416 product-months"):
+        assert words in readme, words
+    assert all((ROOT / link).exists() for link in re.findall(r"\]\((?!http)([^)]+)\)", readme))
+    assert "https://landed-cost-planner.streamlit.app" in readme[:600] and "\u2014" not in text + readme
+
+
 def test_links_author_and_nothing_private():
     for link in ("https://landed-cost-planner.streamlit.app", "https://public.tableau.com/app/profile/peter.thompson3425/viz/ImportCostWatch/FreightCostOverTime"):
         assert f'href="{link}"' in BODY.split('id="recommendations"')[0]
     assert '<meta name="author" content="Peter Thompson">' in PAGE
-    pdf = (ROOT / "report" / "report.pdf").read_bytes()
-    for name, content in (("web page", PAGE.lower().encode()), ("pdf", pdf.lower())):
+    for name in ("report.html", "report.pdf", "summary.html", "summary.pdf"):
+        content = (ROOT / "report" / name).read_bytes().lower()
+        assert b"peter thompson" in content, name
         for word in (b"cl" + b"aude", b"anth" + b"ropic", b"c:\\users", b"file:///"):
             assert word not in content, (name, word)
     assert "\u2014" not in TEXT and all(re.search(r'alt="[^"]+"', i) for i in re.findall(r"<img[^>]+>", BODY))

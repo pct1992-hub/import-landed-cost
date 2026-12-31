@@ -2,5 +2,6 @@ project:
   title: "Logistics and Landed Cost"
   render:
     - report/report.qmd
+    - report/summary.qmd
   post-render:
     - report/trim_icons.py

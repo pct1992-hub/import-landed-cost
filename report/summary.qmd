@@ -1,0 +1,95 @@
+---
+title: "What Does It Really Cost to Import It?"
+jupyter: python3
+tbl-colwidths: false
+execute:
+  echo: false
+  warning: false
+format:
+  html:
+    subtitle: "One-Page Summary for Supply Chain and Finance"
+    author: "Peter Thompson"
+    date: 2026-12-31
+    date-format: "MMMM D, YYYY"
+    embed-resources: true
+    theme: cosmo
+    format-links: false
+    include-in-header:
+      - text: |
+          <style>
+          @media (max-width: 600px) {
+            main table, main table * { font-size: 0.7rem !important; }
+            main table td, main table th { padding-left: 0.15rem !important; padding-right: 0.15rem !important; }
+          }
+          </style>
+  typst:
+    subtitle: "One-Page Summary for Supply Chain and Finance"
+    include-in-header:
+      - text: |
+          #set document(author: "Peter Thompson")
+    papersize: us-letter
+    margin:
+      x: 0.75in
+      y: 0.5in
+    fontsize: 9.5pt
+    mainfont: "Segoe UI"
+    fig-pos: "H"
+    include-before-body:
+      - text: |
+          #set par(leading: 0.55em, spacing: 0.75em)
+          #show heading: set block(above: 0.9em, below: 0.5em)
+          #show table: set text(size: 8.5pt, hyphenate: false)
+          #show table: set par(justify: false)
+          #set table(inset: (x: 5pt, y: 4.6pt))
+          #show link: set text(fill: rgb("#1f5fae"))
+---
+
+```{python}
+import sys
+sys.path.insert(0, ".")
+from facts import *
+```
+
+::: {.content-visible when-format="typst"}
+```{=typst}
+#align(center)[Peter Thompson, December 31, 2026]
+#v(0.6em)
+```
+:::
+
+**Budget freight as a range, and give duty its own line with a high case.** From January to October 2026, estimated duty came to more per kilogram than freight for `{python} WORDS[more_duty_2026]` of twelve everyday products. In the same months of 2024, it was `{python} WORDS[more_duty_2024]`.
+
+[Open the Landed Cost Planner](https://landed-cost-planner.streamlit.app) to price your own shipment and compare countries and shipping methods. If it's asleep, click "Yes, get this app back up!" and give it a minute.
+
+## What to Plan For
+
+```{python}
+#| label: tbl-plan
+#| tbl-cap: "Freight Budget and Exposure by Product"
+def cell(p, m):
+    r = budget.loc[(p, m)]
+    return f"{usd(r.forecast)} ({usd(r.low_80)} to {usd(r.high_80)})" if r.enough_data else "Not enough data"
+x = expo.sort_values("duty_at_recent_high_adds_pct", ascending=False)
+one = lambda c: x[c].map(lambda v: pct(v, 1)).values
+table(pd.DataFrame({"Product": x.index, "Ocean Freight per Kg": [cell(p, "Ocean") for p in x.index], "Air Freight per Kg": [cell(p, "Air") for p in x.index],
+                    "Freight Share": one("freight_pct_of_landed_cost"), "Duty Share": one("duty_pct_of_landed_cost"), "High Duty Adds": one("duty_at_recent_high_adds_pct")}),
+      right=("Ocean Freight per Kg", "Air Freight per Kg"))
+```
+
+Freight is the average expected for November 2026 to October 2027, with a range meant to hold the actual result 80% of the time. Shares are of landed cost: product value, freight, and estimated duty, up to the first US port. "High duty adds" is what landed cost would gain if estimated duty went back to its highest month since January 2025. It shows a risk, not a forecast.
+
+## For the Head of Supply Chain
+
+- **Air rarely pays for itself on cost alone.** With example inputs (25 extra days at sea and 20% a year to hold inventory), goods would need to be worth about `{python} usd(air.break_even_value_per_kg.iloc[0], 0)` per kilogram (coffee) to `{python} usd(air.break_even_value_per_kg.iloc[-1], 0)` (pasta). Use air when speed, short shelf life, or avoiding a stockout is worth the extra freight.
+- **A few supplier countries are worth a quote.** `{python} str(len(passed))` of `{python} str(len(options))` alternatives passed a screen, led by olive oil from Tunisia. Most of the gaps are product price, so check quality and product type first.
+- **Freight matters most for soft drinks, pasta, juice, and soap,** which are cheap per kilogram.
+
+## For the CFO
+
+- **Set the freight cushion by method.** Plan for ocean freight up to `{python} pct(high["Ocean"])` above the forecast, and air up to `{python} pct(high["Air"])` above. Apply those percentages to your own rates.
+- **Duty is the bigger risk for `{python} WORDS[duty_bigger]` of the twelve products.** Coffee shows how fast it can move: its estimated rate was `{python} pct(coffee_duty["2025-10-01"], 1)` in October 2025 and `{python} pct(coffee_duty["2025-12-01"], 1)` two months later.
+- **Recheck duty after January 25, 2027.** Hearings begin that day on more proposed duties. They were not in effect on December 31, 2026.
+
+## Before Using These Numbers
+
+These are averages across all importers, not quotes. Estimated duty isn't duty paid, and it leaves out refunds. Trucking, storage, broker fees, and delivery times aren't in the data. Read the [full report](https://pct1992-hub.github.io/import-landed-cost/report/report.html) or see the trends in the [Import Cost Watch dashboard](https://public.tableau.com/app/profile/peter.thompson3425/viz/ImportCostWatch/FreightCostOverTime). This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
