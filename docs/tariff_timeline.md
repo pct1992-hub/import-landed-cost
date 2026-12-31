@@ -14,13 +14,13 @@ These are the actions most likely to affect the twelve products, taken from Fede
 | Nov 13, 2025 | Certain farm products taken out of the reciprocal duties and the Brazil duty | [Reciprocal](https://www.federalregister.gov/d/2025-21203), [Brazil](https://www.federalregister.gov/d/2025-21417) |
 | Feb 20, 2026 | Supreme Court ruled that IEEPA does not allow tariffs. An order the same day ended those duties. A trade press report says collection stopped February 24 | [Order](https://www.federalregister.gov/d/2026-03832) |
 | Feb 24, 2026 | Temporary 10% surcharge for 150 days, with exceptions that include certain farm products | [Proclamation](https://www.federalregister.gov/d/2026-03824) |
-| July 2026 | 25% duty on Brazil under Section 301, with exemptions. Trade press gives July 22 as the start date, still to confirm | [Notice](https://www.federalregister.gov/d/2026-14542) |
+| Jul 22, 2026 | 25% duty on Brazil under Section 301, with exemptions | [Notice](https://www.federalregister.gov/d/2026-14542) |
 | Jul 24, 2026 | Section 301 duties on about 60 economies, with exemptions. Many are 12.5%. For the European Union and Taiwan, the new duty tops the normal rate up to 10% in total | [Notice](https://www.federalregister.gov/d/2026-15181) |
 | Aug 22, 2026 | Added 50% duty on Canadian wine, spirits, non-alcoholic beer, and lip, eye, and nail makeup. The makeup is listed in the motor vehicle order | [Drinks](https://www.federalregister.gov/d/2026-14991), [Dairy](https://www.federalregister.gov/d/2026-14992), [Motor vehicles](https://www.federalregister.gov/d/2026-14997), [Three-day delay](https://www.federalregister.gov/d/2026-17294) |
 | Sep 15, 2026 | The 50% duty was extended to most Canadian cheese, and removed from liqueurs and some whiskies in containers over 4 liters | [Drinks change](https://www.federalregister.gov/d/2026-18838), [Motor vehicles change](https://www.federalregister.gov/d/2026-18839) |
 | Sep 29, 2026 | Canadian wine and spirits in bottles, cans, boxes, kegs, or similar containers, and non-alcoholic beer, barred from import. Cheese is not on the list | [Drinks](https://www.federalregister.gov/d/2026-18835), [Dairy](https://www.federalregister.gov/d/2026-18836) |
 | Oct 30, 2026 | The 50% duty was extended to Canadian toilet soap in bars (3401.11.50) and sweetened cocoa powder (1806.10) | [Order](https://www.federalregister.gov/d/2026-22292) |
-| Proposed Dec 3, 2026 | More Section 301 duties proposed on the European Union, China, and other economies. Not in effect | [European Union notice](https://www.federalregister.gov/d/2026-24543) |
+| Proposed Dec 3, 2026 | More Section 301 duties proposed on the European Union, China, and other economies. Not in effect. Comments are due January 5, 2027, and hearings begin January 25 | [European Union notice](https://www.federalregister.gov/d/2026-24543) |
 
 ## What the Data Shows Next to These Dates
 
@@ -34,5 +34,4 @@ Matching dates don't prove that one caused the other. These are estimated duties
 
 ## Still to Confirm
 
-- The start date of the Section 301 duty on Brazil.
 - The dairy import ban mentions a separate order changing which dairy products pay the 50% duty. It was not found in the Federal Register.

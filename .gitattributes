@@ -1,0 +1,5 @@
+# Keep these files byte for byte
+*.pdf binary
+*.png binary
+*.twbx binary
+*.hyper binary

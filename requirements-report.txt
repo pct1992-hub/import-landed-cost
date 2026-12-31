@@ -1,0 +1,6 @@
+# Only needed to redraw the charts and rebuild the report. The app doesn't use these.
+pandas==3.1.2
+numpy==2.6.0
+matplotlib==3.11.2
+tabulate==0.10.0
+jupyter==1.1.1

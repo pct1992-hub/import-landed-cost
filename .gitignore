@@ -21,3 +21,6 @@ Thumbs.db
 
 # Model data, rebuilt by src/05_build_model_data.py
 data/model/
+
+/.quarto/
+**/*.quarto_ipynb
