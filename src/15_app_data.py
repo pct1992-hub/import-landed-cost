@@ -99,7 +99,7 @@ if __name__ == "__main__":
             for y1 in range(y0 + 1, 2027):
                 b = bri.bridge(product, y0, y1, 10 if y1 == 2026 else 12)
                 rows.append([product, y0, y1, *b[:6]])
-    pd.DataFrame(rows, columns=["product", "from_year", "to_year", "start", "price", "freight", "duty", "country_mix", "end"]).round(4).to_csv(APP / "bridges.csv", index=False)
+    pd.DataFrame(rows, columns=["product", "from_year", "to_year", "start", "price", "freight", "duty", "country_mix", "end"]).round(5).to_csv(APP / "bridges.csv", index=False)
 
     about = {"data_through": "October 2026", "built_on": "December 31, 2026", "slope": {k: round(v, 4) for k, v in slope.items()},
              "usual_relative_value": [round(v, 3) for v in usual], "range_check_pct": {k: round(100 * v, 1) for k, v in inside.items()}}

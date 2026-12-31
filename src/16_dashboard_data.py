@@ -84,7 +84,7 @@ def break_even_line():
 
 
 if __name__ == "__main__":
-    for name, build, digits in (("monthly", monthly, 4), ("duty", duty, 3), ("bridge", bridge, 4), ("forecast", forecast, 4), ("backtest", backtest, 5), ("break_even_line", break_even_line, 5)):
+    for name, build, digits in (("monthly", monthly, 4), ("duty", duty, 3), ("bridge", bridge, 5), ("forecast", forecast, 4), ("backtest", backtest, 5), ("break_even_line", break_even_line, 5)):
         d = build()
         assert not d.drop(columns="notice", errors="ignore").isna().any().any(), f"{name} has blanks"
         d.round(digits).to_csv(OUT / f"{name}.csv", index=False, lineterminator="\n")
