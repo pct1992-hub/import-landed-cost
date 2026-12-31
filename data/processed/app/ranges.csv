@@ -1,0 +1,19 @@
+method,route_size,months_ahead,low,high,lines
+Air,Large,1 to 3,0.4281,2.3373,2383
+Air,Large,4 to 6,0.4069,2.3302,1695
+Air,Large,7 to 12,0.3803,2.2095,1471
+Air,Medium,1 to 3,0.2836,2.7374,2772
+Air,Medium,4 to 6,0.2881,2.7541,2012
+Air,Medium,7 to 12,0.2843,2.7479,1722
+Air,Small,1 to 3,0.2712,2.5291,538
+Air,Small,4 to 6,0.2314,2.738,391
+Air,Small,7 to 12,0.3225,2.974,379
+Ocean,Large,1 to 3,0.5328,2.0,17842
+Ocean,Large,4 to 6,0.5242,2.0581,13046
+Ocean,Large,7 to 12,0.523,2.0927,11394
+Ocean,Medium,1 to 3,0.4497,2.1148,14252
+Ocean,Medium,4 to 6,0.4365,2.2204,10451
+Ocean,Medium,7 to 12,0.4366,2.2904,9249
+Ocean,Small,1 to 3,0.398,2.3682,6328
+Ocean,Small,4 to 6,0.3964,2.4634,4678
+Ocean,Small,7 to 12,0.3942,2.6863,4140

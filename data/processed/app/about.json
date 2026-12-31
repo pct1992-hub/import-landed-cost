@@ -1,0 +1,16 @@
+{
+  "data_through": "October 2026",
+  "built_on": "December 31, 2026",
+  "slope": {
+    "Ocean": 0.3892,
+    "Air": 0.4131
+  },
+  "usual_relative_value": [
+    0.301,
+    3.246
+  ],
+  "range_check_pct": {
+    "Air": 78.4,
+    "Ocean": 80.1
+  }
+}
