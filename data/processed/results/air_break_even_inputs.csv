@@ -1,0 +1,193 @@
+product,extra_days_at_sea,holding_cost_pct_a_year,break_even_value_per_kg
+Beauty and Skin Care,15,10.0,1361.81
+Beauty and Skin Care,15,20.0,411.11
+Beauty and Skin Care,15,30.0,203.7
+Beauty and Skin Care,15,40.0,123.78
+Beauty and Skin Care,25,10.0,563.51
+Beauty and Skin Care,25,20.0,169.66
+Beauty and Skin Care,25,30.0,84.07
+Beauty and Skin Care,25,40.0,51.08
+Beauty and Skin Care,35,10.0,314.57
+Beauty and Skin Care,35,20.0,94.71
+Beauty and Skin Care,35,30.0,46.93
+Beauty and Skin Care,35,40.0,28.52
+Beauty and Skin Care,45,10.0,203.7
+Beauty and Skin Care,45,20.0,61.33
+Beauty and Skin Care,45,30.0,30.39
+Beauty and Skin Care,45,40.0,18.47
+Cheese,15,10.0,851.97
+Cheese,15,20.0,257.19
+Cheese,15,30.0,127.44
+Cheese,15,40.0,77.44
+Cheese,25,10.0,352.54
+Cheese,25,20.0,106.14
+Cheese,25,30.0,52.59
+Cheese,25,40.0,31.96
+Cheese,35,10.0,196.8
+Cheese,35,20.0,59.25
+Cheese,35,30.0,29.36
+Cheese,35,40.0,17.84
+Cheese,45,10.0,127.44
+Cheese,45,20.0,38.37
+Cheese,45,30.0,19.01
+Cheese,45,40.0,11.52
+Chocolate,15,10.0,1361.81
+Chocolate,15,20.0,411.11
+Chocolate,15,30.0,203.7
+Chocolate,15,40.0,123.78
+Chocolate,25,10.0,563.51
+Chocolate,25,20.0,169.66
+Chocolate,25,30.0,84.07
+Chocolate,25,40.0,51.08
+Chocolate,35,10.0,314.57
+Chocolate,35,20.0,94.71
+Chocolate,35,30.0,46.93
+Chocolate,35,40.0,28.52
+Chocolate,45,10.0,203.7
+Chocolate,45,20.0,61.33
+Chocolate,45,30.0,30.39
+Chocolate,45,40.0,18.47
+Coffee,15,10.0,282.19
+Coffee,15,20.0,84.96
+Coffee,15,30.0,42.1
+Coffee,15,40.0,25.58
+Coffee,25,10.0,116.46
+Coffee,25,20.0,35.06
+Coffee,25,30.0,17.37
+Coffee,25,40.0,10.53
+Coffee,35,10.0,65.01
+Coffee,35,20.0,19.57
+Coffee,35,30.0,9.67
+Coffee,35,40.0,5.88
+Coffee,45,10.0,42.1
+Coffee,45,20.0,12.64
+Coffee,45,30.0,6.26
+Coffee,45,40.0,3.81
+Juice,15,10.0,917.59
+Juice,15,20.0,277.0
+Juice,15,30.0,137.25
+Juice,15,40.0,83.4
+Juice,25,10.0,379.69
+Juice,25,20.0,114.32
+Juice,25,30.0,56.64
+Juice,25,40.0,34.42
+Juice,35,10.0,211.96
+Juice,35,20.0,63.82
+Juice,35,30.0,31.62
+Juice,35,40.0,19.21
+Juice,45,10.0,137.25
+Juice,45,20.0,41.32
+Juice,45,30.0,20.48
+Juice,45,40.0,12.44
+Olive Oil,15,10.0,556.09
+Olive Oil,15,20.0,167.87
+Olive Oil,15,30.0,83.18
+Olive Oil,15,40.0,50.54
+Olive Oil,25,10.0,230.11
+Olive Oil,25,20.0,69.28
+Olive Oil,25,30.0,34.33
+Olive Oil,25,40.0,20.86
+Olive Oil,35,10.0,128.45
+Olive Oil,35,20.0,38.68
+Olive Oil,35,30.0,19.16
+Olive Oil,35,40.0,11.64
+Olive Oil,45,10.0,83.18
+Olive Oil,45,20.0,25.04
+Olive Oil,45,30.0,12.38
+Olive Oil,45,40.0,7.52
+Pasta,15,10.0,1822.65
+Pasta,15,20.0,548.77
+Pasta,15,30.0,271.91
+Pasta,15,40.0,165.66
+Pasta,25,10.0,752.21
+Pasta,25,20.0,227.08
+Pasta,25,30.0,112.52
+Pasta,25,40.0,68.37
+Pasta,35,10.0,421.03
+Pasta,35,20.0,126.76
+Pasta,35,30.0,62.81
+Pasta,35,40.0,38.17
+Pasta,45,10.0,271.91
+Pasta,45,20.0,82.09
+Pasta,45,30.0,40.67
+Pasta,45,40.0,24.65
+Soap and Body Wash,15,10.0,1277.9
+Soap and Body Wash,15,20.0,384.75
+Soap and Body Wash,15,30.0,191.15
+Soap and Body Wash,15,40.0,116.15
+Soap and Body Wash,25,10.0,527.39
+Soap and Body Wash,25,20.0,159.21
+Soap and Body Wash,25,30.0,78.89
+Soap and Body Wash,25,40.0,47.93
+Soap and Body Wash,35,10.0,295.19
+Soap and Body Wash,35,20.0,88.88
+Soap and Body Wash,35,30.0,44.04
+Soap and Body Wash,35,40.0,26.76
+Soap and Body Wash,45,10.0,191.15
+Soap and Body Wash,45,20.0,57.55
+Soap and Body Wash,45,30.0,28.52
+Soap and Body Wash,45,40.0,17.28
+Soft Drinks and Other,15,10.0,1195.99
+Soft Drinks and Other,15,20.0,360.09
+Soft Drinks and Other,15,30.0,178.42
+Soft Drinks and Other,15,40.0,108.42
+Soft Drinks and Other,25,10.0,493.58
+Soft Drinks and Other,25,20.0,149.0
+Soft Drinks and Other,25,30.0,73.83
+Soft Drinks and Other,25,40.0,44.86
+Soft Drinks and Other,35,10.0,276.27
+Soft Drinks and Other,35,20.0,83.18
+Soft Drinks and Other,35,30.0,41.22
+Soft Drinks and Other,35,40.0,25.04
+Soft Drinks and Other,45,10.0,178.42
+Soft Drinks and Other,45,20.0,53.72
+Soft Drinks and Other,45,30.0,26.62
+Soft Drinks and Other,45,40.0,16.17
+Spirits,15,10.0,577.11
+Spirits,15,20.0,173.76
+Spirits,15,30.0,86.1
+Spirits,15,40.0,52.32
+Spirits,25,10.0,238.17
+Spirits,25,20.0,71.71
+Spirits,25,30.0,35.53
+Spirits,25,40.0,21.59
+Spirits,35,10.0,132.96
+Spirits,35,20.0,40.03
+Spirits,35,30.0,19.84
+Spirits,35,40.0,12.05
+Spirits,45,10.0,86.1
+Spirits,45,20.0,25.92
+Spirits,45,30.0,12.84
+Spirits,45,40.0,7.78
+Sugar Candy and Gum,15,10.0,1237.9
+Sugar Candy and Gum,15,20.0,372.71
+Sugar Candy and Gum,15,30.0,184.68
+Sugar Candy and Gum,15,40.0,112.22
+Sugar Candy and Gum,25,10.0,510.88
+Sugar Candy and Gum,25,20.0,153.82
+Sugar Candy and Gum,25,30.0,76.22
+Sugar Candy and Gum,25,40.0,46.31
+Sugar Candy and Gum,35,10.0,285.2
+Sugar Candy and Gum,35,20.0,86.1
+Sugar Candy and Gum,35,30.0,42.66
+Sugar Candy and Gum,35,40.0,25.85
+Sugar Candy and Gum,45,10.0,184.68
+Sugar Candy and Gum,45,20.0,55.6
+Sugar Candy and Gum,45,30.0,27.55
+Sugar Candy and Gum,45,40.0,16.74
+Wine,15,10.0,1164.71
+Wine,15,20.0,351.61
+Wine,15,30.0,174.22
+Wine,15,40.0,105.86
+Wine,25,10.0,481.95
+Wine,25,20.0,145.11
+Wine,25,30.0,71.9
+Wine,25,40.0,43.69
+Wine,35,10.0,269.04
+Wine,35,20.0,81.0
+Wine,35,30.0,40.14
+Wine,35,40.0,24.39
+Wine,45,10.0,174.22
+Wine,45,20.0,52.45
+Wine,45,30.0,25.99
+Wine,45,40.0,15.79
