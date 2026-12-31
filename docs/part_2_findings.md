@@ -5,7 +5,7 @@
 
 For air freight, a regression beat the best simple baseline by 12.7% in the test year. For ocean freight, no regression beat it by enough, so the forecast uses the average of the last three months. Both 80% ranges passed their check, but many are wide.
 
-The forecast covers 132 air and 633 ocean combinations of product, country, and method. To price your own shipment, open the [Landed Cost Planner](https://landed-cost-planner.streamlit.app). If it's asleep, click "Yes, get this app back up!" and give it a minute.
+The forecast covers 132 air and 633 ocean combinations of product, country, and method. To price your own shipment, open the [Landed Cost Planner](https://landed-cost-planner.streamlit.app). If it's asleep, click "Yes, get this app back up!" and give it a minute. To see costs over time, open the [Import Cost Watch dashboard](https://public.tableau.com/app/profile/peter.thompson3425/viz/ImportCostWatch/FreightCostOverTime).
 
 ## The Test
 

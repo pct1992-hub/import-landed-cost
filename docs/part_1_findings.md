@@ -5,7 +5,7 @@
 
 From January to October 2026, estimated duty added more per kilogram than freight for nine of the twelve products. In the same months of 2024, it was three. For similar goods, air costs about 3.3 times as much as ocean per kilogram, not the 13 times that simple averages suggest.
 
-Everything here covers air and ocean imports that meet the rules in the [analysis plan](analysis_plan.md): 159,569 lines from January 2017 to October 2026. A line is one 6-digit code, country, month, and method. To price your own shipment, open the [Landed Cost Planner](https://landed-cost-planner.streamlit.app). If it's asleep, click "Yes, get this app back up!" and give it a minute.
+Everything here covers air and ocean imports that meet the rules in the [analysis plan](analysis_plan.md): 159,569 lines from January 2017 to October 2026. A line is one 6-digit code, country, month, and method. To price your own shipment, open the [Landed Cost Planner](https://landed-cost-planner.streamlit.app). If it's asleep, click "Yes, get this app back up!" and give it a minute. To see costs over time, open the [Import Cost Watch dashboard](https://public.tableau.com/app/profile/peter.thompson3425/viz/ImportCostWatch/FreightCostOverTime).
 
 ## Correction
 
