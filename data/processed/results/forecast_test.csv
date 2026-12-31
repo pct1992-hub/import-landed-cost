@@ -1,0 +1,7 @@
+method,model,role,used,error_per_kg,median_pct_error,pct_inside_80_range,forecasts,pct_better_than_baseline
+Air,Last Three Months,better baseline,False,0.5752,39.7807,76.3909,8484,
+Air,Same Month Last Year,other baseline,False,0.6664,44.1111,77.6874,8484,
+Air,"Recent-Rate Regression, Weighted by Kilograms",candidate,True,0.5025,38.7533,78.6539,8484,12.6504
+Ocean,Last Three Months,better baseline,True,0.0261,24.3042,78.8981,45650,
+Ocean,Same Month Last Year,other baseline,False,0.034,30.7744,78.9244,45650,
+Ocean,"Part 1 Regression, Adjusted to Each Series",candidate,False,0.0264,25.2554,79.5465,45650,-1.1234

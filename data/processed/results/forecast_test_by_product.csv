@@ -1,0 +1,97 @@
+method,product,model,error_per_kg,median_pct_error,forecasts
+Air,Beauty and Skin Care,Last Three Months,0.51895,31.50055,2474
+Air,Beauty and Skin Care,Same Month Last Year,0.61683,36.50372,2474
+Air,Beauty and Skin Care,"Part 1 Regression, Adjusted to Each Series",0.54668,31.29691,2474
+Air,Beauty and Skin Care,"Recent-Rate Regression, Weighted by Kilograms",0.46497,27.42499,2474
+Air,Cheese,Last Three Months,0.53184,29.06011,940
+Air,Cheese,Same Month Last Year,0.56874,30.66591,940
+Air,Cheese,"Part 1 Regression, Adjusted to Each Series",0.51921,29.53681,940
+Air,Cheese,"Recent-Rate Regression, Weighted by Kilograms",0.41761,34.32533,940
+Air,Chocolate,Last Three Months,0.78499,48.21809,1164
+Air,Chocolate,Same Month Last Year,0.8492,49.58767,1164
+Air,Chocolate,"Part 1 Regression, Adjusted to Each Series",0.7507,47.20488,1164
+Air,Chocolate,"Recent-Rate Regression, Weighted by Kilograms",0.71153,47.341,1164
+Air,Coffee,Last Three Months,0.65522,39.77601,689
+Air,Coffee,Same Month Last Year,0.7313,45.19522,689
+Air,Coffee,"Part 1 Regression, Adjusted to Each Series",0.64373,39.75595,689
+Air,Coffee,"Recent-Rate Regression, Weighted by Kilograms",0.55786,41.10521,689
+Air,Juice,Last Three Months,0.72139,54.56595,67
+Air,Juice,Same Month Last Year,0.65526,58.24298,67
+Air,Juice,"Part 1 Regression, Adjusted to Each Series",0.71756,49.59215,67
+Air,Juice,"Recent-Rate Regression, Weighted by Kilograms",0.65428,45.32049,67
+Air,Olive Oil,Last Three Months,0.83127,37.02281,255
+Air,Olive Oil,Same Month Last Year,0.94478,50.8964,255
+Air,Olive Oil,"Part 1 Regression, Adjusted to Each Series",0.87021,41.61343,255
+Air,Olive Oil,"Recent-Rate Regression, Weighted by Kilograms",0.66157,41.47524,255
+Air,Pasta,Last Three Months,0.71679,40.41378,78
+Air,Pasta,Same Month Last Year,0.67778,36.77196,78
+Air,Pasta,"Part 1 Regression, Adjusted to Each Series",0.75324,29.38776,78
+Air,Pasta,"Recent-Rate Regression, Weighted by Kilograms",0.63657,38.63028,78
+Air,Soap and Body Wash,Last Three Months,0.80652,49.93264,701
+Air,Soap and Body Wash,Same Month Last Year,0.95872,51.6572,701
+Air,Soap and Body Wash,"Part 1 Regression, Adjusted to Each Series",0.74133,49.64429,701
+Air,Soap and Body Wash,"Recent-Rate Regression, Weighted by Kilograms",0.71544,45.61846,701
+Air,Soft Drinks and Other,Last Three Months,1.01234,90.94246,200
+Air,Soft Drinks and Other,Same Month Last Year,0.96812,78.62402,200
+Air,Soft Drinks and Other,"Part 1 Regression, Adjusted to Each Series",0.95618,86.0313,200
+Air,Soft Drinks and Other,"Recent-Rate Regression, Weighted by Kilograms",0.92402,87.90456,200
+Air,Spirits,Last Three Months,0.41821,56.22574,400
+Air,Spirits,Same Month Last Year,0.50124,60.48802,400
+Air,Spirits,"Part 1 Regression, Adjusted to Each Series",0.45188,59.58164,400
+Air,Spirits,"Recent-Rate Regression, Weighted by Kilograms",0.31017,50.70756,400
+Air,Sugar Candy and Gum,Last Three Months,1.34865,55.7919,980
+Air,Sugar Candy and Gum,Same Month Last Year,1.53242,63.50064,980
+Air,Sugar Candy and Gum,"Part 1 Regression, Adjusted to Each Series",1.29727,53.00714,980
+Air,Sugar Candy and Gum,"Recent-Rate Regression, Weighted by Kilograms",1.14331,56.89302,980
+Air,Wine,Last Three Months,0.28834,32.35614,536
+Air,Wine,Same Month Last Year,0.36913,32.14057,536
+Air,Wine,"Part 1 Regression, Adjusted to Each Series",0.6317,42.06919,536
+Air,Wine,"Recent-Rate Regression, Weighted by Kilograms",0.26178,32.47043,536
+Ocean,Beauty and Skin Care,Last Three Months,0.06019,28.29649,3829
+Ocean,Beauty and Skin Care,Same Month Last Year,0.08055,35.97736,3829
+Ocean,Beauty and Skin Care,"Part 1 Regression, Adjusted to Each Series",0.05771,28.80437,3829
+Ocean,Beauty and Skin Care,"Recent-Rate Regression, Weighted by Kilograms",0.0552,27.94722,3829
+Ocean,Cheese,Last Three Months,0.04198,21.69246,3263
+Ocean,Cheese,Same Month Last Year,0.05407,27.05215,3263
+Ocean,Cheese,"Part 1 Regression, Adjusted to Each Series",0.03877,21.814,3263
+Ocean,Cheese,"Recent-Rate Regression, Weighted by Kilograms",0.04247,22.43731,3263
+Ocean,Chocolate,Last Three Months,0.079,29.7057,4392
+Ocean,Chocolate,Same Month Last Year,0.08339,34.3872,4392
+Ocean,Chocolate,"Part 1 Regression, Adjusted to Each Series",0.074,28.23112,4392
+Ocean,Chocolate,"Recent-Rate Regression, Weighted by Kilograms",0.06797,27.5635,4392
+Ocean,Coffee,Last Three Months,0.01671,22.53389,3851
+Ocean,Coffee,Same Month Last Year,0.02052,26.63081,3851
+Ocean,Coffee,"Part 1 Regression, Adjusted to Each Series",0.01656,24.61134,3851
+Ocean,Coffee,"Recent-Rate Regression, Weighted by Kilograms",0.01545,23.29989,3851
+Ocean,Juice,Last Three Months,0.02616,22.51412,4582
+Ocean,Juice,Same Month Last Year,0.03621,29.68529,4582
+Ocean,Juice,"Part 1 Regression, Adjusted to Each Series",0.02487,22.24489,4582
+Ocean,Juice,"Recent-Rate Regression, Weighted by Kilograms",0.02577,24.54739,4582
+Ocean,Olive Oil,Last Three Months,0.03452,30.33751,1120
+Ocean,Olive Oil,Same Month Last Year,0.03194,30.72329,1120
+Ocean,Olive Oil,"Part 1 Regression, Adjusted to Each Series",0.03381,30.81943,1120
+Ocean,Olive Oil,"Recent-Rate Regression, Weighted by Kilograms",0.0304,27.06985,1120
+Ocean,Pasta,Last Three Months,0.02635,21.2075,3726
+Ocean,Pasta,Same Month Last Year,0.03504,24.34077,3726
+Ocean,Pasta,"Part 1 Regression, Adjusted to Each Series",0.02479,22.37922,3726
+Ocean,Pasta,"Recent-Rate Regression, Weighted by Kilograms",0.02368,20.4895,3726
+Ocean,Soap and Body Wash,Last Three Months,0.02919,22.71524,3289
+Ocean,Soap and Body Wash,Same Month Last Year,0.03726,31.71009,3289
+Ocean,Soap and Body Wash,"Part 1 Regression, Adjusted to Each Series",0.02685,21.99657,3289
+Ocean,Soap and Body Wash,"Recent-Rate Regression, Weighted by Kilograms",0.02623,22.72599,3289
+Ocean,Soft Drinks and Other,Last Three Months,0.01689,21.56814,5795
+Ocean,Soft Drinks and Other,Same Month Last Year,0.02451,33.67196,5795
+Ocean,Soft Drinks and Other,"Part 1 Regression, Adjusted to Each Series",0.01989,24.24026,5795
+Ocean,Soft Drinks and Other,"Recent-Rate Regression, Weighted by Kilograms",0.01846,22.87398,5795
+Ocean,Spirits,Last Three Months,0.02805,27.80021,4414
+Ocean,Spirits,Same Month Last Year,0.04247,36.57938,4414
+Ocean,Spirits,"Part 1 Regression, Adjusted to Each Series",0.03859,32.71942,4414
+Ocean,Spirits,"Recent-Rate Regression, Weighted by Kilograms",0.02395,26.62512,4414
+Ocean,Sugar Candy and Gum,Last Three Months,0.03981,24.96466,4508
+Ocean,Sugar Candy and Gum,Same Month Last Year,0.04521,28.59879,4508
+Ocean,Sugar Candy and Gum,"Part 1 Regression, Adjusted to Each Series",0.03945,24.7763,4508
+Ocean,Sugar Candy and Gum,"Recent-Rate Regression, Weighted by Kilograms",0.04251,25.9682,4508
+Ocean,Wine,Last Three Months,0.01702,24.068,2881
+Ocean,Wine,Same Month Last Year,0.02039,25.07786,2881
+Ocean,Wine,"Part 1 Regression, Adjusted to Each Series",0.01422,25.46206,2881
+Ocean,Wine,"Recent-Rate Regression, Weighted by Kilograms",0.01631,24.05247,2881
