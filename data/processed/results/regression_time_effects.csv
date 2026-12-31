@@ -1,0 +1,81 @@
+run,kind,period,pct_difference,low_95,high_95
+Main,month,2,1.41,-2.43,5.41
+Main,month,3,-0.1,-3.26,3.16
+Main,month,4,1.47,-2.09,5.15
+Main,month,5,1.28,-2.29,4.99
+Main,month,6,5.02,1.15,9.03
+Main,month,7,3.15,-0.52,6.95
+Main,month,8,2.89,-1.33,7.29
+Main,month,9,4.3,0.31,8.44
+Main,month,10,4.31,0.96,7.76
+Main,month,11,1.41,-2.25,5.2
+Main,month,12,-0.3,-3.92,3.46
+Main,year,2017,2.79,-5.47,11.77
+Main,year,2018,0.34,-5.59,6.64
+Main,year,2020,-4.4,-14.46,6.84
+Main,year,2021,15.24,0.19,32.55
+Main,year,2022,38.06,13.82,67.46
+Main,year,2023,6.07,-7.08,21.08
+Main,year,2024,-3.99,-15.39,8.94
+Main,year,2025,-5.86,-16.93,6.69
+Main,year,2026,-7.32,-19.28,6.4
+Extra: Ocean Lines Only,month,2,1.66,-2.33,5.81
+Extra: Ocean Lines Only,month,3,-0.89,-4.26,2.61
+Extra: Ocean Lines Only,month,4,1.21,-2.53,5.1
+Extra: Ocean Lines Only,month,5,0.75,-2.84,4.46
+Extra: Ocean Lines Only,month,6,4.8,-0.14,9.97
+Extra: Ocean Lines Only,month,7,3.17,-1.23,7.76
+Extra: Ocean Lines Only,month,8,2.57,-2.35,7.73
+Extra: Ocean Lines Only,month,9,3.59,-0.97,8.36
+Extra: Ocean Lines Only,month,10,5.43,1.98,9.0
+Extra: Ocean Lines Only,month,11,1.95,-1.9,5.95
+Extra: Ocean Lines Only,month,12,-1.19,-5.11,2.89
+Extra: Ocean Lines Only,year,2017,3.72,-3.66,11.66
+Extra: Ocean Lines Only,year,2018,0.5,-5.29,6.63
+Extra: Ocean Lines Only,year,2020,-7.96,-16.24,1.12
+Extra: Ocean Lines Only,year,2021,10.91,-0.22,23.28
+Extra: Ocean Lines Only,year,2022,37.62,13.77,66.47
+Extra: Ocean Lines Only,year,2023,4.38,-7.27,17.5
+Extra: Ocean Lines Only,year,2024,-6.24,-16.02,4.69
+Extra: Ocean Lines Only,year,2025,-7.77,-17.53,3.13
+Extra: Ocean Lines Only,year,2026,-8.89,-19.52,3.14
+Extra: Air Lines Only,month,2,1.14,-11.54,15.65
+Extra: Air Lines Only,month,3,4.59,-4.54,14.58
+Extra: Air Lines Only,month,4,3.51,-7.59,15.94
+Extra: Air Lines Only,month,5,4.42,-7.87,18.34
+Extra: Air Lines Only,month,6,6.37,-6.17,20.58
+Extra: Air Lines Only,month,7,3.3,-7.12,14.89
+Extra: Air Lines Only,month,8,4.81,-4.89,15.5
+Extra: Air Lines Only,month,9,8.0,-5.87,23.91
+Extra: Air Lines Only,month,10,-0.63,-12.39,12.7
+Extra: Air Lines Only,month,11,-0.68,-10.81,10.61
+Extra: Air Lines Only,month,12,4.45,-6.73,16.97
+Extra: Air Lines Only,year,2017,-3.64,-14.87,9.08
+Extra: Air Lines Only,year,2018,-0.96,-8.83,7.6
+Extra: Air Lines Only,year,2020,17.74,4.28,32.94
+Extra: Air Lines Only,year,2021,44.01,10.09,88.39
+Extra: Air Lines Only,year,2022,38.61,-0.12,92.35
+Extra: Air Lines Only,year,2023,15.18,-8.5,44.98
+Extra: Air Lines Only,year,2024,10.46,-10.62,36.5
+Extra: Air Lines Only,year,2025,4.94,-17.46,33.42
+Extra: Air Lines Only,year,2026,1.54,-24.35,36.3
+Extra: Weighted by Kilograms,month,2,-0.01,-3.01,3.08
+Extra: Weighted by Kilograms,month,3,1.11,-3.04,5.44
+Extra: Weighted by Kilograms,month,4,-1.14,-4.69,2.53
+Extra: Weighted by Kilograms,month,5,0.83,-3.09,4.92
+Extra: Weighted by Kilograms,month,6,2.42,-0.05,4.94
+Extra: Weighted by Kilograms,month,7,3.81,0.76,6.94
+Extra: Weighted by Kilograms,month,8,2.91,-0.35,6.28
+Extra: Weighted by Kilograms,month,9,5.36,2.05,8.76
+Extra: Weighted by Kilograms,month,10,5.04,1.52,8.68
+Extra: Weighted by Kilograms,month,11,5.3,1.12,9.66
+Extra: Weighted by Kilograms,month,12,2.49,-0.46,5.52
+Extra: Weighted by Kilograms,year,2017,-4.99,-9.66,-0.07
+Extra: Weighted by Kilograms,year,2018,-4.07,-7.08,-0.95
+Extra: Weighted by Kilograms,year,2020,1.6,-2.2,5.54
+Extra: Weighted by Kilograms,year,2021,16.42,3.31,31.2
+Extra: Weighted by Kilograms,year,2022,52.75,26.94,83.81
+Extra: Weighted by Kilograms,year,2023,15.97,6.27,26.56
+Extra: Weighted by Kilograms,year,2024,7.75,0.32,15.72
+Extra: Weighted by Kilograms,year,2025,8.79,-1.3,19.92
+Extra: Weighted by Kilograms,year,2026,6.54,-4.75,19.16

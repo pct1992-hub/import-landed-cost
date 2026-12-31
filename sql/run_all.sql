@@ -66,5 +66,8 @@ SET client_min_messages = warning;
 \echo Running 19_new_findings
 \qecho '== 19_new_findings'
 \i sql/19_new_findings.sql
+\echo Running 20_model_totals
+\qecho '== 20_model_totals'
+\i sql/20_model_totals.sql
 \o
 \echo All steps finished.

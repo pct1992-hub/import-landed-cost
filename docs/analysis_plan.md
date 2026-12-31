@@ -88,3 +88,6 @@ Totals and averages are weighted: total charges divided by total kilograms, not 
 ## Changes After Approval
 
 Any change after approval is added here with its date and reason.
+
+- **December 31, 2026, decision 7:** the official lists show the import ban covers packaged wine and spirits and non-alcoholic beer, not cheese. The rule is the same. It just doesn't apply to cheese.
+- **December 31, 2026, Part 1 details the plan left open:** each line counts equally in the regression. Each uncertainty range uses the widest of three versions (grouped by product, by country, and by both), because the combined version can come out too small. Three extra runs were added and are labeled as extra: weighted by kilograms, ocean only, and air only.

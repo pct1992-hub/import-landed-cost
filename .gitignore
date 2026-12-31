@@ -19,5 +19,5 @@ desktop.ini
 Thumbs.db
 .vscode/
 
-# Files exported for the models, rebuilt by sql/20_export_model_data.sql
+# Model data, rebuilt by src/05_build_model_data.py
 data/model/
