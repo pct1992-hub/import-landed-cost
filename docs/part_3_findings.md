@@ -7,7 +7,7 @@
 2. **For most products, duty is a bigger budget risk than freight.** For ten of the twelve, estimated duty going back to its highest month since January 2025 would add more to landed cost than freight reaching the top of its range.
 3. **Most gaps between supplier countries are product price, not freight or duty.** 38 alternatives passed the screen for a closer look, led by olive oil from Tunisia.
 
-Everything here covers air and ocean imports, with costs up to the first US port. "The past 12 months" means November 2025 to October 2026. The Landed Cost Planner app isn't built yet, and its link will go here.
+Everything here covers air and ocean imports, with costs up to the first US port. "The past 12 months" means November 2025 to October 2026. To price your own shipment, open the [Landed Cost Planner](https://landed-cost-planner.streamlit.app). If it's asleep, click "Yes, get this app back up!" and give it a minute.
 
 ## When Air Makes Sense
 
