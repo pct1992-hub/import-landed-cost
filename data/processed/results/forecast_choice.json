@@ -1,0 +1,9 @@
+{
+  "chosen_on": "2026-12-31",
+  "scored_on": "Targets from November 2022 to October 2025 only",
+  "rule": "Lowest average absolute error in dollars per kilogram, weighted by kilograms, for each method",
+  "candidate": {"Air": "Recent-Rate Regression, Weighted by Kilograms", "Ocean": "Part 1 Regression, Adjusted to Each Series"},
+  "baselines": ["Last Three Months", "Same Month Last Year"],
+  "must_beat_better_baseline_by_pct": 5,
+  "ranges": "Middle 80% of actual-to-forecast ratios from the last 12 months of targets before the test year, by method, size group, and months ahead"
+}

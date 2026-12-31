@@ -1,0 +1,37 @@
+method,year,model,error_per_kg,median_pct_error,forecasts
+Air,Nov 2022 to Oct 2023,Last Three Months,0.73817,35.80776,6913
+Air,Nov 2022 to Oct 2023,Same Month Last Year,1.05483,47.77999,6913
+Air,Nov 2022 to Oct 2023,Part 1 Regression,0.95383,46.98513,6913
+Air,Nov 2022 to Oct 2023,"Part 1 Regression, Adjusted to Each Series",0.64593,35.03553,6913
+Air,Nov 2022 to Oct 2023,Recent-Rate Regression,0.80846,34.33061,6913
+Air,Nov 2022 to Oct 2023,"Recent-Rate Regression, Weighted by Kilograms",0.66589,33.09512,6913
+Air,Nov 2023 to Oct 2024,Last Three Months,0.69817,37.67808,13433
+Air,Nov 2023 to Oct 2024,Same Month Last Year,0.88977,44.91235,13433
+Air,Nov 2023 to Oct 2024,Part 1 Regression,0.94878,47.48536,13433
+Air,Nov 2023 to Oct 2024,"Part 1 Regression, Adjusted to Each Series",0.69674,37.59144,13433
+Air,Nov 2023 to Oct 2024,Recent-Rate Regression,0.7389,36.18,13433
+Air,Nov 2023 to Oct 2024,"Recent-Rate Regression, Weighted by Kilograms",0.65036,36.93162,13433
+Air,Nov 2024 to Oct 2025,Last Three Months,0.63562,38.78752,13987
+Air,Nov 2024 to Oct 2025,Same Month Last Year,0.79657,42.20197,13987
+Air,Nov 2024 to Oct 2025,Part 1 Regression,0.87038,50.21349,13987
+Air,Nov 2024 to Oct 2025,"Part 1 Regression, Adjusted to Each Series",0.60355,38.88771,13987
+Air,Nov 2024 to Oct 2025,Recent-Rate Regression,0.68123,36.87372,13987
+Air,Nov 2024 to Oct 2025,"Recent-Rate Regression, Weighted by Kilograms",0.57626,37.24325,13987
+Ocean,Nov 2022 to Oct 2023,Last Three Months,0.04305,31.08995,44163
+Ocean,Nov 2022 to Oct 2023,Same Month Last Year,0.07132,43.77112,44163
+Ocean,Nov 2022 to Oct 2023,Part 1 Regression,0.04831,36.60898,44163
+Ocean,Nov 2022 to Oct 2023,"Part 1 Regression, Adjusted to Each Series",0.03977,30.26046,44163
+Ocean,Nov 2022 to Oct 2023,Recent-Rate Regression,0.06304,34.66021,44163
+Ocean,Nov 2022 to Oct 2023,"Recent-Rate Regression, Weighted by Kilograms",0.04843,31.76659,44163
+Ocean,Nov 2023 to Oct 2024,Last Three Months,0.03333,26.87456,82969
+Ocean,Nov 2023 to Oct 2024,Same Month Last Year,0.04658,36.1226,82969
+Ocean,Nov 2023 to Oct 2024,Part 1 Regression,0.04739,36.44579,82969
+Ocean,Nov 2023 to Oct 2024,"Part 1 Regression, Adjusted to Each Series",0.03231,27.02897,82969
+Ocean,Nov 2023 to Oct 2024,Recent-Rate Regression,0.04275,28.78202,82969
+Ocean,Nov 2023 to Oct 2024,"Recent-Rate Regression, Weighted by Kilograms",0.03298,26.96246,82969
+Ocean,Nov 2024 to Oct 2025,Last Three Months,0.02723,25.41427,83791
+Ocean,Nov 2024 to Oct 2025,Same Month Last Year,0.03278,30.1829,83791
+Ocean,Nov 2024 to Oct 2025,Part 1 Regression,0.04492,38.73498,83791
+Ocean,Nov 2024 to Oct 2025,"Part 1 Regression, Adjusted to Each Series",0.02732,26.14583,83791
+Ocean,Nov 2024 to Oct 2025,Recent-Rate Regression,0.03006,26.00563,83791
+Ocean,Nov 2024 to Oct 2025,"Recent-Rate Regression, Weighted by Kilograms",0.02578,25.29788,83791

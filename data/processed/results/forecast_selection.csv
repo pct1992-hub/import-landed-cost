@@ -1,0 +1,13 @@
+method,model,error_per_kg,median_pct_error,forecasts
+Air,Last Three Months,0.67875,37.76304,34333
+Air,Same Month Last Year,0.88047,44.14824,34333
+Air,Part 1 Regression,0.91604,48.36217,34333
+Air,"Part 1 Regression, Adjusted to Each Series",0.64724,37.5224,34333
+Air,Recent-Rate Regression,0.72708,36.13415,34333
+Air,"Recent-Rate Regression, Weighted by Kilograms",0.62142,36.35529,34333
+Ocean,Last Three Months,0.03275,27.03719,210923
+Ocean,Same Month Last Year,0.04581,34.8734,210923
+Ocean,Part 1 Regression,0.04655,37.40958,210923
+Ocean,"Part 1 Regression, Adjusted to Each Series",0.03173,27.27416,210923
+Ocean,Recent-Rate Regression,0.04155,28.53137,210923
+Ocean,"Recent-Rate Regression, Weighted by Kilograms",0.03309,27.11771,210923

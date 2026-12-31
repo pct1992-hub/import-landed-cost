@@ -91,3 +91,9 @@ Any change after approval is added here with its date and reason.
 
 - **December 31, 2026, decision 7:** the official lists show the import ban covers packaged wine and spirits and non-alcoholic beer, not cheese. The rule is the same. It just doesn't apply to cheese.
 - **December 31, 2026, Part 1 details the plan left open:** each line counts equally in the regression. Each uncertainty range uses the widest of three versions (grouped by product, by country, and by both), because the combined version can come out too small. Three extra runs were added and are labeled as extra: weighted by kilograms, ocean only, and air only.
+- **December 31, 2026, Part 2 choices, saved before the test year was opened:**
+  - Four regressions were compared with the two baselines on targets from November 2022 to October 2025. The candidate for each method is the one with the lowest main score. For air, that is a regression on each series' recent rates, weighted by kilograms (8% better than the better baseline). For ocean, it is the Part 1 regression adjusted to each series' last three months (3% better).
+  - The winning rule is applied to air and ocean separately. Ocean is over 99% of the weight, so one combined score would hide air.
+  - The three-month average is total charges divided by total kilograms. If a series has no usable month in the last three, or none in the same month last year, its 12-month average is used, then its 24-month average.
+  - Months when a series falls below the minimum size are not scored.
+  - The 80% ranges come from the last 12 months of errors before the test year, by method, size of series, and months ahead.
