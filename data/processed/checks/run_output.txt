@@ -1,0 +1,366 @@
+== 01_create_tables
+CREATE SCHEMA
+CREATE SCHEMA
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+INSERT 0 12
+== 02_load_raw
+COPY 291108
+COPY 1416
+COPY 17889
+COPY 150
+== 03_check_load
+DROP TABLE
+SELECT 12
+        product        | hs4  | rows  | codes | countries | first_month | last_month | months_missing | repeated_rows | value_billions 
+-----------------------+------+-------+-------+-----------+-------------+------------+----------------+---------------+----------------
+ Cheese                | 0406 | 16610 |     5 |        89 | 2017-01     | 2026-10    |              0 |             0 |         14.918
+ Coffee                | 0901 | 25674 |     5 |       147 | 2017-01     | 2026-10    |              0 |             0 |         78.541
+ Olive Oil             | 1509 |  8638 |     5 |        81 | 2017-01     | 2026-10    |              0 |             0 |         18.183
+ Sugar Candy and Gum   | 1704 | 14174 |     2 |       123 | 2017-01     | 2026-10    |              0 |             0 |         25.015
+ Chocolate             | 1806 | 29576 |     5 |       128 | 2017-01     | 2026-10    |              0 |             0 |         37.238
+ Pasta                 | 1902 | 22042 |     5 |       115 | 2017-01     | 2026-10    |              0 |             0 |         13.076
+ Juice                 | 2009 | 46308 |    17 |       137 | 2017-01     | 2026-10    |              0 |             0 |         27.545
+ Soft Drinks and Other | 2202 | 21966 |     3 |       144 | 2017-01     | 2026-10    |              0 |             0 |         31.596
+ Wine                  | 2204 | 15873 |     5 |       123 | 2017-01     | 2026-10    |              0 |             0 |         62.601
+ Spirits               | 2208 | 33661 |     7 |       150 | 2017-01     | 2026-10    |              0 |             0 |         95.407
+ Beauty and Skin Care  | 3304 | 30725 |     5 |       172 | 2017-01     | 2026-10    |              0 |             0 |         58.851
+ Soap and Body Wash    | 3401 | 25861 |     4 |       140 | 2017-01     | 2026-10    |              0 |             0 |         14.194
+(12 rows)
+
+== 04_trap_01_totals_mixed_with_details
+DROP TABLE
+SELECT 9
+ product_level |      country_level       | rows |    value    | kept 
+---------------+--------------------------+------+-------------+------
+ HS10          | All-country total        |  399 |  4856411928 | f
+ HS10          | Regions and trade groups | 4885 | 21102592263 | f
+ HS10          | Single countries         | 7000 |  4856411928 | f
+ HS4           | All-country total        |   12 |  4856411928 | f
+ HS4           | Regions and trade groups |  226 | 21102592263 | f
+ HS4           | Single countries         | 1106 |  4856411928 | f
+ HS6           | All-country total        |   67 |  4856411928 | f
+ HS6           | Regions and trade groups | 1169 | 21102592263 | f
+ HS6           | Single countries         | 3025 |  4856411928 | t
+(9 rows)
+
+ everything_added_up | correct_total | times_overstated 
+---------------------+---------------+------------------
+         92446248357 |    4856411928 |             19.0
+(1 row)
+
+DROP TABLE
+SELECT 1416
+ product_months | exact_matches | mismatches 
+----------------+---------------+------------
+           1416 |          1416 |          0
+(1 row)
+
+== 05_trap_02_two_kinds_of_imports
+DROP TABLE
+SELECT 120
+ product | year | duty_rate_correct_pct | duty_rate_wrong_pct | gap_points 
+---------+------+-----------------------+---------------------+------------
+ Spirits | 2026 |                  4.69 |                4.40 |      -0.29
+ Juice   | 2020 |                  6.03 |                6.23 |       0.20
+ Wine    | 2026 |                 10.95 |               10.75 |      -0.20
+ Juice   | 2021 |                  4.95 |                5.13 |       0.18
+ Wine    | 2025 |                  8.10 |                7.93 |      -0.17
+ Juice   | 2022 |                  4.43 |                4.57 |       0.14
+ Spirits | 2025 |                  3.08 |                2.94 |      -0.14
+ Juice   | 2026 |                  7.34 |                7.46 |       0.12
+ Juice   | 2019 |                  4.83 |                4.95 |       0.12
+ Juice   | 2018 |                  4.92 |                5.02 |       0.10
+(10 rows)
+
+ cleared_but_nothing_arrived | arrived_but_nothing_cleared 
+-----------------------------+-----------------------------
+                        1872 |                        2210
+(1 row)
+
+== 06_build_clean_tables
+DROP TABLE
+DROP TABLE
+SELECT 197918
+SELECT 264229
+ raw_rows | clean_rows | value_lost | value_gap_after_split 
+----------+------------+------------+-----------------------
+   291108 |     197918 |          0 |                     0
+(1 row)
+
+== 07_trap_03_air_and_ocean_carry_different_goods
+DROP TABLE
+SELECT 7
+ value_per_kg_band | air_per_kg | ocean_per_kg | air_value_per_kg | ocean_value_per_kg | air_share_of_weight_pct 
+-------------------+------------+--------------+------------------+--------------------+-------------------------
+ 1. Under $2       |       0.70 |         0.12 |             1.47 |               1.04 |                    0.03
+ 2. $2 to $5       |       0.94 |         0.16 |             3.35 |               3.31 |                    0.16
+ 3. $5 to $10      |       1.56 |         0.16 |             7.48 |               6.87 |                    0.42
+ 4. $10 to $25     |       1.87 |         0.29 |            16.68 |              14.01 |                    3.60
+ 5. $25 to $50     |       2.22 |         0.42 |            34.50 |              33.22 |                   19.56
+ 6. $50 and Over   |       2.68 |         0.95 |            90.54 |              70.48 |                   51.22
+ All               |       1.93 |         0.14 |            31.81 |               3.44 |                    0.46
+(7 rows)
+
+== 08_trap_04_truck_rail_and_other
+DROP TABLE
+SELECT 214
+    cty_name    |    value    | other_value | other_share_pct | other_freight_share_pct 
+----------------+-------------+-------------+-----------------+-------------------------
+ MEXICO         | 67735518444 | 55872539913 |            82.5 |                    1.05
+ CANADA         | 53750211587 | 53420678453 |            99.4 |                    0.88
+ UNITED KINGDOM | 21457595301 |   666461439 |             3.1 |                    3.78
+ FRANCE         | 59345310951 |   555550836 |             0.9 |                    2.34
+ HUNGARY        |   730621004 |   540364995 |            74.0 |                    0.10
+ ITALY          | 48632558910 |   480417148 |             1.0 |                    2.58
+ BRAZIL         | 22125425546 |   445381016 |             2.0 |                    1.00
+ COLOMBIA       | 17140343180 |   434540095 |             2.5 |                    0.55
+ CHINA          | 14610473844 |   315399950 |             2.2 |                    7.37
+ GERMANY        |  9799045456 |   287717461 |             2.9 |                    2.46
+(10 rows)
+
+ negative_values | negative_charges 
+-----------------+------------------
+               0 |                0
+(1 row)
+
+== 09_trap_05_origin_is_not_the_route
+DROP TABLE
+SELECT 20
+    cty_name     |    value    | ocean_value | ocean_share_pct 
+-----------------+-------------+-------------+-----------------
+ SWITZERLAND     | 14767399888 | 13778641298 |            93.3
+ AUSTRIA         |  6693589492 |  6657436550 |            99.5
+ ETHIOPIA        |  1820869956 |  1781820850 |            97.9
+ UGANDA          |   683407276 |   674209974 |            98.7
+ RWANDA          |   230339277 |   225527316 |            97.9
+ MOLDOVA         |   228483830 |   212378713 |            93.0
+ HUNGARY         |   730621004 |   179491555 |            24.6
+ CZECH REPUBLIC  |   181053141 |   111279518 |            61.5
+ SERBIA          |   102072065 |    95938556 |            94.0
+ ZAMBIA          |    74583684 |    74346025 |            99.7
+ ARMENIA         |    77251442 |    67354639 |            87.2
+ BOLIVIA         |    78014581 |    66385603 |            85.1
+ BURUNDI         |    58617207 |    55829473 |            95.2
+ NORTH MACEDONIA |    42327643 |    38817397 |            91.7
+ LAOS            |    22001495 |    21970782 |            99.9
+ SLOVAKIA        |    21034688 |    20162364 |            95.9
+ NEPAL           |    12999670 |    12304452 |            94.7
+ MALAWI          |     6962079 |     6668968 |            95.8
+ PARAGUAY        |     2031080 |     1839183 |            90.6
+ ZIMBABWE        |     1248040 |     1191107 |            95.4
+(20 rows)
+
+    value    | ocean_value | ocean_share_pct 
+-------------+-------------+-----------------
+ 25834907538 | 24083594323 |            93.2
+(1 row)
+
+== 10_trap_06_estimated_duty
+DROP TABLE
+SELECT 408
+   month    | duty_rate_pct | duty_millions 
+------------+---------------+---------------
+ 2024-01-01 |          1.69 |          71.1
+ 2024-02-01 |          1.45 |          61.6
+ 2024-03-01 |          1.14 |          54.6
+ 2024-04-01 |          1.17 |          58.2
+ 2024-05-01 |          1.28 |          63.6
+ 2024-06-01 |          1.39 |          65.7
+ 2024-07-01 |          1.50 |          74.7
+ 2024-08-01 |          1.42 |          71.4
+ 2024-09-01 |          1.54 |          76.0
+ 2024-10-01 |          1.57 |          81.1
+ 2024-11-01 |          1.44 |          75.1
+ 2024-12-01 |          1.73 |          87.5
+ 2025-01-01 |          1.62 |          83.7
+ 2025-02-01 |          1.44 |          68.1
+ 2025-03-01 |          2.12 |         120.3
+ 2025-04-01 |          3.33 |         178.8
+ 2025-05-01 |          7.62 |         391.1
+ 2025-06-01 |          8.60 |         438.5
+ 2025-07-01 |          8.83 |         456.1
+ 2025-08-01 |          9.41 |         412.7
+ 2025-09-01 |         12.53 |         536.4
+ 2025-10-01 |         13.19 |         585.1
+ 2025-11-01 |         10.07 |         429.5
+ 2025-12-01 |          7.69 |         332.5
+ 2026-01-01 |          7.83 |         313.8
+ 2026-02-01 |          6.38 |         256.7
+ 2026-03-01 |          6.10 |         301.7
+ 2026-04-01 |          6.63 |         306.4
+ 2026-05-01 |          6.49 |         300.3
+ 2026-06-01 |          6.42 |         300.2
+ 2026-07-01 |          5.54 |         261.9
+ 2026-08-01 |          6.13 |         296.8
+ 2026-09-01 |          6.94 |         311.3
+ 2026-10-01 |          6.78 |         326.5
+(34 rows)
+
+ rows_with_duty_above_value | their_value | their_duty 
+----------------------------+-------------+------------
+                         13 |    17402511 |   19240995
+(1 row)
+
+== 11_trap_07_tiny_shipments
+DROP TABLE
+SELECT 12
+ method | min_kg | min_value | lines_kept | lines_kept_pct | value_kept_pct | median_per_kg | p99_per_kg | highest_per_kg 
+--------+--------+-----------+------------+----------------+----------------+---------------+------------+----------------
+ Air    |      0 |         0 |      48425 |          100.0 |         100.00 |          1.97 |      43.33 |        3130.00
+ Air    |    100 |      1000 |      43727 |           90.3 |          99.85 |          1.83 |      12.72 |         104.69
+ Air    |    500 |      5000 |      30496 |           63.0 |          99.17 |          1.67 |       9.86 |          34.98
+ Air    |   1000 |     10000 |      23627 |           48.8 |          98.37 |          1.62 |       9.16 |          34.98
+ Air    |   5000 |     25000 |      11639 |           24.0 |          93.94 |          1.50 |       8.16 |          34.98
+ Air    |  10000 |     50000 |       7737 |           16.0 |          89.46 |          1.52 |       8.08 |          18.05
+ Ocean  |      0 |         0 |     172525 |          100.0 |         100.00 |          0.17 |       2.29 |         728.00
+ Ocean  |    100 |      1000 |     171640 |           99.5 |         100.00 |          0.17 |       2.05 |          88.36
+ Ocean  |    500 |      5000 |     154647 |           89.6 |          99.98 |          0.17 |       1.65 |          29.02
+ Ocean  |   1000 |     10000 |     141507 |           82.0 |          99.94 |          0.17 |       1.45 |          29.02
+ Ocean  |   5000 |     25000 |     116916 |           67.8 |          99.75 |          0.17 |       1.09 |           9.25
+ Ocean  |  10000 |     50000 |      98083 |           56.9 |          99.41 |          0.16 |       1.00 |           7.49
+(12 rows)
+
+== 12_trap_08_missing_weights_and_zero_charges
+DROP TABLE
+SELECT 7
+ method |          status          | lines  |    value     |  weight_kg   
+--------+--------------------------+--------+--------------+--------------
+ Air    | Below minimum size       |  24798 |    259615234 |     15552603
+ Air    | Charges reported as zero |    560 |      2911659 |       521401
+ Air    | Kept                     |  23627 |  15691496299 |    537069454
+ Air    | Missing weight           |      2 |         9384 |            0
+ Ocean  | Below minimum size       |  31018 |    196344783 |     86523811
+ Ocean  | Charges reported as zero |    794 |     37322835 |      5331546
+ Ocean  | Kept                     | 141507 | 345749334262 | 108445856297
+(7 rows)
+
+ method |       product       |       cty_name       | lines |  value   
+--------+---------------------+----------------------+-------+----------
+ Ocean  | Chocolate           | LUXEMBOURG           |   121 | 13319138
+ Ocean  | Chocolate           | AUSTRIA              |    37 |  3189821
+ Ocean  | Sugar Candy and Gum | LUXEMBOURG           |    68 |  1880798
+ Ocean  | Chocolate           | SWITZERLAND          |     1 |  1814244
+ Ocean  | Cheese              | GERMANY              |    10 |  1734604
+ Ocean  | Chocolate           | SLOVAKIA             |    79 |  1696172
+ Ocean  | Chocolate           | NETHERLANDS          |    17 |  1551997
+ Ocean  | Chocolate           | UNITED ARAB EMIRATES |    48 |  1130070
+ Ocean  | Chocolate           | BULGARIA             |    67 |  1080470
+ Ocean  | Coffee              | MEXICO               |    13 |  1049324
+(10 rows)
+
+== 13_trap_09_product_codes_change
+DROP TABLE
+SELECT 68
+  product  |  hs6   | years_with_imports | first_month | last_month |   value    
+-----------+--------+--------------------+-------------+------------+------------
+ Olive Oil | 150910 |                  5 | 2017-01     | 2021-12    | 5442289537
+ Olive Oil | 150920 |                  5 | 2022-01     | 2026-10    | 8521096295
+ Olive Oil | 150930 |                  5 | 2022-01     | 2026-10    |  163970344
+ Olive Oil | 150940 |                  5 | 2022-01     | 2026-10    |   82585450
+ Wine      | 220430 |                  9 | 2017-04     | 2026-09    |     556046
+(5 rows)
+
+ year | old_code_millions | new_codes_millions 
+------+-------------------+--------------------
+ 2017 |            1089.0 |                   
+ 2018 |            1157.9 |                   
+ 2019 |            1013.2 |                   
+ 2020 |            1043.5 |                   
+ 2021 |            1138.7 |                   
+ 2022 |                   |             1299.9
+ 2023 |                   |             1607.1
+ 2024 |                   |             2495.3
+ 2025 |                   |             1891.4
+ 2026 |                   |             1474.0
+(10 rows)
+
+== 14_trap_10_extreme_years
+DROP TABLE
+SELECT 260
+ year | ocean_per_kg | air_per_kg | ocean_share_pct | air_share_pct 
+------+--------------+------------+-----------------+---------------
+ 2017 |        0.113 |      1.209 |            3.75 |          5.10
+ 2018 |        0.114 |      1.333 |            3.79 |          5.56
+ 2019 |        0.117 |      1.302 |            3.92 |          5.47
+ 2020 |        0.121 |      1.808 |            4.26 |          6.51
+ 2021 |        0.145 |      2.576 |            4.83 |          8.00
+ 2022 |        0.198 |      2.489 |            6.20 |          6.84
+ 2023 |        0.153 |      2.012 |            4.47 |          5.97
+ 2024 |        0.143 |      2.078 |            4.11 |          5.94
+ 2025 |        0.142 |      1.777 |            4.08 |          5.76
+ 2026 |        0.139 |      1.897 |            4.11 |          6.75
+(10 rows)
+
+== 15_trap_11_revisions
+ last_update |  rows  |       first_pull       |       last_pull        
+-------------+--------+------------------------+------------------------
+ 0           | 291108 | 2026-12-31 10:13:17-05 | 2026-12-31 10:31:42-05
+(1 row)
+
+DROP TABLE
+SELECT 0
+ revised_rows 
+--------------
+            0
+(1 row)
+
+== 16_trap_12_quiet_failures
+ status | requests |  rows  |                                     note                                     
+--------+----------+--------+------------------------------------------------------------------------------
+ ok     |      149 | 310593 | 
+ failed |        1 |      0 | Got a web page instead of data. The key is missing, wrong, or not activated.
+(2 rows)
+
+DROP TABLE
+SELECT 0
+ missing_product_months 
+------------------------
+                      0
+(1 row)
+
+ files | files_that_match 
+-------+------------------
+   120 |              120
+(1 row)
+
+== 17_removal_log
+DROP TABLE
+SELECT 7
+ step |                     removed                      |                             reason                             | rows_removed | value_removed | pct_of_value 
+------+--------------------------------------------------+----------------------------------------------------------------+--------------+---------------+--------------
+    1 | Rows where every measure is zero                 | Nothing arrived or cleared that month                          |        93190 |             0 |        0.000
+    2 | Rows with goods cleared for sale but no arrivals | Kept for duty, not used for freight                            |         1872 |             0 |        0.000
+    3 | No weight: share of value only                   | Truck, rail, and other: freight shown only as a share of value |        41923 |  115227532318 |       24.148
+    4 | Missing weight                                   | Value but no weight                                            |            2 |          9384 |        0.000
+    5 | Charges reported as zero                         | Freight cannot really be free                                  |         1354 |      40234494 |        0.008
+    6 | Below minimum size                               | Under 1,000 kilograms or $10,000 in the month                  |        55816 |     455960017 |        0.096
+    7 | Kept                                             | Used for freight per kilogram                                  |       165134 |  361440830561 |       75.748
+(7 rows)
+
+ method | lines_kept | lines  | value_kept_pct 
+--------+------------+--------+----------------
+ Air    |      23627 |  48987 |          98.35
+ Ocean  |     141507 | 173319 |          99.93
+(2 rows)
+
+== 18_export_checks
+COPY 12
+COPY 9
+COPY 1416
+COPY 120
+COPY 7
+COPY 214
+COPY 20
+COPY 408
+COPY 12
+COPY 7
+COPY 68
+COPY 260
+COPY 0
+COPY 0
+COPY 7

@@ -1,0 +1,10 @@
+product_level,country_level,rows,value,kept
+HS10,All-country total,399,4856411928,f
+HS10,Regions and trade groups,4885,21102592263,f
+HS10,Single countries,7000,4856411928,f
+HS4,All-country total,12,4856411928,f
+HS4,Regions and trade groups,226,21102592263,f
+HS4,Single countries,1106,4856411928,f
+HS6,All-country total,67,4856411928,f
+HS6,Regions and trade groups,1169,21102592263,f
+HS6,Single countries,3025,4856411928,t

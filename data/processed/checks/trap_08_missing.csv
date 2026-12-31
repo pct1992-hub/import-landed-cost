@@ -1,0 +1,8 @@
+method,status,lines,value,weight_kg
+Air,Kept,23627,15691496299,537069454
+Air,Missing weight,2,9384,0
+Ocean,Kept,141507,345749334262,108445856297
+Air,Charges reported as zero,560,2911659,521401
+Air,Below minimum size,24798,259615234,15552603
+Ocean,Charges reported as zero,794,37322835,5331546
+Ocean,Below minimum size,31018,196344783,86523811
