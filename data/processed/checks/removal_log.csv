@@ -4,5 +4,6 @@ step,removed,reason,rows_removed,value_removed,pct_of_value
 3,No weight: share of value only,"Truck, rail, and other: freight shown only as a share of value",41923,115227532318,24.148
 4,Missing weight,Value but no weight,2,9384,0.000
 5,Charges reported as zero,Freight cannot really be free,1354,40234494,0.008
-6,Below minimum size,"Under 1,000 kilograms or $10,000 in the month",55816,455960017,0.096
-7,Kept,Used for freight per kilogram,165134,361440830561,75.748
+6,Placeholder charges,"Charges under 0.1% of value, usually a few dollars",10573,711448016,0.149
+7,Below minimum size,"Under 1,000 kilograms or $10,000 in the month",50808,421969714,0.088
+8,Kept,Used for freight per kilogram,159569,360763372848,75.606

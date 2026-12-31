@@ -1,47 +1,47 @@
 run,measure,estimate,low_95,high_95,lines,product_groups,r_squared
-Main,Ocean: Change in Freight per Kg for 10% More Value per Kg,4.4716,3.8213,5.126,165134,12,0.318
-Main,Air: Change in Freight per Kg for 10% More Value per Kg,4.53,3.1128,5.9667,165134,12,0.318
-Main,Change in Freight per Kg for Twice the Weight,1.1736,-1.1701,3.5728,165134,12,0.318
-Main,"Air Compared With Ocean at $2 per Kg, Times",3.7722,2.6044,5.4636,165134,12,0.318
-Main,"Air Compared With Ocean at $5 per Kg, Times",3.7925,2.9285,4.9113,165134,12,0.318
-Main,"Air Compared With Ocean at $20 per Kg, Times",3.8234,3.1651,4.6187,165134,12,0.318
-Without 2021 and 2022,Ocean: Change in Freight per Kg for 10% More Value per Kg,4.4743,3.8242,5.1284,131351,12,0.3165
-Without 2021 and 2022,Air: Change in Freight per Kg for 10% More Value per Kg,4.3869,2.9449,5.849,131351,12,0.3165
-Without 2021 and 2022,Change in Freight per Kg for Twice the Weight,0.9747,-1.4343,3.4427,131351,12,0.3165
-Without 2021 and 2022,"Air Compared With Ocean at $2 per Kg, Times",3.8557,2.6122,5.691,131351,12,0.3165
-Without 2021 and 2022,"Air Compared With Ocean at $5 per Kg, Times",3.8248,2.9066,5.033,131351,12,0.3165
-Without 2021 and 2022,"Air Compared With Ocean at $20 per Kg, Times",3.7785,3.103,4.601,131351,12,0.3165
-"Minimum 500 Kg and $5,000",Ocean: Change in Freight per Kg for 10% More Value per Kg,4.6383,3.9696,5.3114,185143,12,0.3185
-"Minimum 500 Kg and $5,000",Air: Change in Freight per Kg for 10% More Value per Kg,4.6299,3.2889,5.9883,185143,12,0.3185
-"Minimum 500 Kg and $5,000",Change in Freight per Kg for Twice the Weight,0.9475,-1.5334,3.491,185143,12,0.3185
-"Minimum 500 Kg and $5,000","Air Compared With Ocean at $2 per Kg, Times",3.8348,2.7703,5.3083,185143,12,0.3185
-"Minimum 500 Kg and $5,000","Air Compared With Ocean at $5 per Kg, Times",3.8318,3.0516,4.8115,185143,12,0.3185
-"Minimum 500 Kg and $5,000","Air Compared With Ocean at $20 per Kg, Times",3.8273,3.172,4.6181,185143,12,0.3185
-"Minimum 5,000 Kg and $25,000",Ocean: Change in Freight per Kg for 10% More Value per Kg,3.921,3.306,4.5396,128555,12,0.3063
-"Minimum 5,000 Kg and $25,000",Air: Change in Freight per Kg for 10% More Value per Kg,4.249,2.6218,5.902,128555,12,0.3063
-"Minimum 5,000 Kg and $25,000",Change in Freight per Kg for Twice the Weight,1.8408,-0.4616,4.1965,128555,12,0.3063
-"Minimum 5,000 Kg and $25,000","Air Compared With Ocean at $2 per Kg, Times",3.5512,2.2691,5.5578,128555,12,0.3063
-"Minimum 5,000 Kg and $25,000","Air Compared With Ocean at $5 per Kg, Times",3.6605,2.681,4.9978,128555,12,0.3063
-"Minimum 5,000 Kg and $25,000","Air Compared With Ocean at $20 per Kg, Times",3.8322,3.1301,4.6917,128555,12,0.3063
-Without Charges Over Half of Value,Ocean: Change in Freight per Kg for 10% More Value per Kg,4.5582,3.9084,5.212,163066,12,0.3117
-Without Charges Over Half of Value,Air: Change in Freight per Kg for 10% More Value per Kg,6.1216,4.2251,8.0525,163066,12,0.3117
-Without Charges Over Half of Value,Change in Freight per Kg for Twice the Weight,1.2614,-1.1733,3.7561,163066,12,0.3117
-Without Charges Over Half of Value,"Air Compared With Ocean at $2 per Kg, Times",2.4418,1.6914,3.5252,163066,12,0.3117
-Without Charges Over Half of Value,"Air Compared With Ocean at $5 per Kg, Times",2.8163,2.2563,3.5154,163066,12,0.3117
-Without Charges Over Half of Value,"Air Compared With Ocean at $20 per Kg, Times",3.4949,2.8131,4.342,163066,12,0.3117
-Uncertainty Grouped by 6-Digit Code,Ocean: Change in Freight per Kg for 10% More Value per Kg,4.4716,3.7645,5.1836,165134,65,0.318
-Uncertainty Grouped by 6-Digit Code,Air: Change in Freight per Kg for 10% More Value per Kg,4.53,3.5448,5.5246,165134,65,0.318
-Uncertainty Grouped by 6-Digit Code,Change in Freight per Kg for Twice the Weight,1.1736,-0.6884,3.0704,165134,65,0.318
-Uncertainty Grouped by 6-Digit Code,"Air Compared With Ocean at $2 per Kg, Times",3.7722,2.9136,4.8838,165134,65,0.318
-Uncertainty Grouped by 6-Digit Code,"Air Compared With Ocean at $5 per Kg, Times",3.7925,3.152,4.5632,165134,65,0.318
-Uncertainty Grouped by 6-Digit Code,"Air Compared With Ocean at $20 per Kg, Times",3.8234,3.3917,4.3101,165134,65,0.318
-Extra: Weighted by Kilograms,Ocean: Change in Freight per Kg for 10% More Value per Kg,4.3557,3.533,5.1849,165134,12,0.5134
-Extra: Weighted by Kilograms,Air: Change in Freight per Kg for 10% More Value per Kg,4.3223,2.7504,5.9182,165134,12,0.5134
-Extra: Weighted by Kilograms,Change in Freight per Kg for Twice the Weight,-1.7845,-3.8133,0.2872,165134,12,0.5134
-Extra: Weighted by Kilograms,"Air Compared With Ocean at $2 per Kg, Times",3.2766,2.067,5.1941,165134,12,0.5134
-Extra: Weighted by Kilograms,"Air Compared With Ocean at $5 per Kg, Times",3.2665,2.2831,4.6736,165134,12,0.5134
-Extra: Weighted by Kilograms,"Air Compared With Ocean at $20 per Kg, Times",3.2513,2.6052,4.0577,165134,12,0.5134
-Extra: Ocean Lines Only,Change in Freight per Kg for 10% More Value per Kg,4.6067,3.9359,5.2819,141507,12,0.1725
-Extra: Ocean Lines Only,Change in Freight per Kg for Twice the Weight,1.8886,-0.244,4.0668,141507,12,0.1725
-Extra: Air Lines Only,Change in Freight per Kg for 10% More Value per Kg,4.3274,3.1812,5.4862,23627,12,0.261
-Extra: Air Lines Only,Change in Freight per Kg for Twice the Weight,-4.4042,-8.5281,-0.0944,23627,12,0.261
+Main,Ocean: Change in Freight per Kg for 10% More Value per Kg,3.7789,3.1988,4.3623,159569,12,0.5792
+Main,Air: Change in Freight per Kg for 10% More Value per Kg,4.0158,2.8625,5.182,159569,12,0.5792
+Main,Change in Freight per Kg for Twice the Weight,-4.627,-6.1443,-3.0852,159569,12,0.5792
+Main,"Air Compared With Ocean at $2 per Kg, Times",3.2294,2.2221,4.6934,159569,12,0.5792
+Main,"Air Compared With Ocean at $5 per Kg, Times",3.301,2.5428,4.2852,159569,12,0.5792
+Main,"Air Compared With Ocean at $20 per Kg, Times",3.4123,2.8552,4.078,159569,12,0.5792
+Without 2021 and 2022,Ocean: Change in Freight per Kg for 10% More Value per Kg,3.7971,3.1937,4.4041,126884,12,0.584
+Without 2021 and 2022,Air: Change in Freight per Kg for 10% More Value per Kg,3.7599,2.5844,4.9489,126884,12,0.584
+Without 2021 and 2022,Change in Freight per Kg for Twice the Weight,-4.8907,-6.4433,-3.3123,126884,12,0.584
+Without 2021 and 2022,"Air Compared With Ocean at $2 per Kg, Times",3.3825,2.2947,4.9859,126884,12,0.584
+Without 2021 and 2022,"Air Compared With Ocean at $5 per Kg, Times",3.3708,2.5649,4.4301,126884,12,0.584
+Without 2021 and 2022,"Air Compared With Ocean at $20 per Kg, Times",3.3533,2.8063,4.0069,126884,12,0.584
+"Minimum 500 Kg and $5,000",Ocean: Change in Freight per Kg for 10% More Value per Kg,3.9086,3.3698,4.4502,177820,12,0.5866
+"Minimum 500 Kg and $5,000",Air: Change in Freight per Kg for 10% More Value per Kg,4.0366,2.9029,5.1828,177820,12,0.5866
+"Minimum 500 Kg and $5,000",Change in Freight per Kg for Twice the Weight,-5.0082,-6.597,-3.3924,177820,12,0.5866
+"Minimum 500 Kg and $5,000","Air Compared With Ocean at $2 per Kg, Times",3.3222,2.3532,4.6903,177820,12,0.5866
+"Minimum 500 Kg and $5,000","Air Compared With Ocean at $5 per Kg, Times",3.3618,2.6377,4.2847,177820,12,0.5866
+"Minimum 500 Kg and $5,000","Air Compared With Ocean at $20 per Kg, Times",3.4225,2.8521,4.1069,177820,12,0.5866
+"Minimum 5,000 Kg and $25,000",Ocean: Change in Freight per Kg for 10% More Value per Kg,3.605,3.0137,4.1996,125471,12,0.546
+"Minimum 5,000 Kg and $25,000",Air: Change in Freight per Kg for 10% More Value per Kg,3.9627,2.7578,5.1818,125471,12,0.546
+"Minimum 5,000 Kg and $25,000",Change in Freight per Kg for Twice the Weight,-3.1562,-4.4978,-1.7958,125471,12,0.546
+"Minimum 5,000 Kg and $25,000","Air Compared With Ocean at $2 per Kg, Times",3.213,2.0803,4.9625,125471,12,0.546
+"Minimum 5,000 Kg and $25,000","Air Compared With Ocean at $5 per Kg, Times",3.3213,2.4493,4.5037,125471,12,0.546
+"Minimum 5,000 Kg and $25,000","Air Compared With Ocean at $20 per Kg, Times",3.492,2.9625,4.1162,125471,12,0.546
+Without Charges Over Half of Value,Ocean: Change in Freight per Kg for 10% More Value per Kg,3.8448,3.2585,4.4343,157501,12,0.5793
+Without Charges Over Half of Value,Air: Change in Freight per Kg for 10% More Value per Kg,5.4532,4.069,6.8559,157501,12,0.5793
+Without Charges Over Half of Value,Change in Freight per Kg for Twice the Weight,-4.5815,-6.1769,-2.959,157501,12,0.5793
+Without Charges Over Half of Value,"Air Compared With Ocean at $2 per Kg, Times",2.1712,1.5584,3.0251,157501,12,0.5793
+Without Charges Over Half of Value,"Air Compared With Ocean at $5 per Kg, Times",2.517,2.0467,3.0953,157501,12,0.5793
+Without Charges Over Half of Value,"Air Compared With Ocean at $20 per Kg, Times",3.1476,2.5661,3.8608,157501,12,0.5793
+Uncertainty Grouped by 6-Digit Code,Ocean: Change in Freight per Kg for 10% More Value per Kg,3.7789,3.358,4.2016,159569,65,0.5792
+Uncertainty Grouped by 6-Digit Code,Air: Change in Freight per Kg for 10% More Value per Kg,4.0158,3.1923,4.8458,159569,65,0.5792
+Uncertainty Grouped by 6-Digit Code,Change in Freight per Kg for Twice the Weight,-4.627,-5.749,-3.4917,159569,65,0.5792
+Uncertainty Grouped by 6-Digit Code,"Air Compared With Ocean at $2 per Kg, Times",3.2294,2.5124,4.1511,159569,65,0.5792
+Uncertainty Grouped by 6-Digit Code,"Air Compared With Ocean at $5 per Kg, Times",3.301,2.7507,3.9614,159569,65,0.5792
+Uncertainty Grouped by 6-Digit Code,"Air Compared With Ocean at $20 per Kg, Times",3.4123,3.0604,3.8045,159569,65,0.5792
+Extra: Weighted by Kilograms,Ocean: Change in Freight per Kg for 10% More Value per Kg,4.2347,3.4357,5.0398,159569,12,0.6039
+Extra: Weighted by Kilograms,Air: Change in Freight per Kg for 10% More Value per Kg,3.9599,2.5025,5.4381,159569,12,0.6039
+Extra: Weighted by Kilograms,Change in Freight per Kg for Twice the Weight,-3.2972,-5.5938,-0.9447,159569,12,0.6039
+Extra: Weighted by Kilograms,"Air Compared With Ocean at $2 per Kg, Times",3.386,2.1342,5.3719,159569,12,0.6039
+Extra: Weighted by Kilograms,"Air Compared With Ocean at $5 per Kg, Times",3.3011,2.2877,4.7636,159569,12,0.6039
+Extra: Weighted by Kilograms,"Air Compared With Ocean at $20 per Kg, Times",3.1768,2.5075,4.0247,159569,12,0.6039
+Extra: Ocean Lines Only,Change in Freight per Kg for 10% More Value per Kg,3.755,3.267,4.2454,136444,12,0.3671
+Extra: Ocean Lines Only,Change in Freight per Kg for Twice the Weight,-4.3323,-5.8892,-2.7497,136444,12,0.3671
+Extra: Air Lines Only,Change in Freight per Kg for 10% More Value per Kg,4.6142,3.6431,5.5945,23125,12,0.3436
+Extra: Air Lines Only,Change in Freight per Kg for Twice the Weight,-6.2103,-9.104,-3.2244,23125,12,0.3436

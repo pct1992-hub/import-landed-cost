@@ -35,6 +35,7 @@ for method, prefix in (("Air", "air"), ("Ocean", "ves")):
 lines = pd.concat(parts, ignore_index=True)
 lines["status"] = "Kept"
 lines.loc[(lines.weight_kg < MIN_KG) | (lines.value < MIN_VALUE), "status"] = "Below minimum size"
+lines.loc[lines.charges * 1000 < lines.value, "status"] = "Placeholder charges"  # Under 0.1% of value
 lines.loc[lines.charges == 0, "status"] = "Charges reported as zero"
 lines.loc[lines.weight_kg == 0, "status"] = "Missing weight"
 

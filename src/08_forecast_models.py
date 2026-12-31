@@ -4,7 +4,7 @@ Author: Peter Thompson
 
 A series is one 4-digit product, country, and method. Each forecast uses only months up to the latest
 one released (the origin) and looks 1 to 12 months past it. A month counts when the series has at least
-1,000 kilograms, $10,000 of value, and charges above zero.
+1,000 kilograms and $10,000 of value. Lines with charges of zero, or under 0.1% of value, are left out.
 """
 
 import numpy as np
@@ -22,7 +22,7 @@ MODELS = ["Last Three Months", "Same Month Last Year", "Part 1 Regression", "Par
 def load_panel():
     """Series by month arrays of charges, weight, and value. Months below the minimum are left empty."""
     d = pd.read_csv(DATA / "freight_lines.csv", dtype={"hs6": str, "cty_code": str})
-    d = d[(d.weight_kg > 0) & (d.charges > 0)]
+    d = d[(d.weight_kg > 0) & (d.charges > 0) & (d.charges * 1000 >= d.value)]
     g = d.groupby(KEYS + ["month"])[["charges", "weight_kg", "value"]].sum()
     g = g[(g.weight_kg >= 1000) & (g.value >= 10000)]
     months = pd.date_range("2017-01-01", "2026-10-01", freq="MS").strftime("%Y-%m-%d")

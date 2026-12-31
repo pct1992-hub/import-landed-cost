@@ -1,9 +1,12 @@
-"""Part 2, step 2: open the test year once, apply the winning rule, and check the 80% ranges.
+"""Part 2, step 2: score the test year, apply the winning rule, and check the 80% ranges.
 
 Author: Peter Thompson
 
 The model for each method, the rule, and the range method were saved in forecast_choice.json first.
 Forecasts are made from every month from October 2025 to September 2026.
+
+This ran twice on December 31, 2026. The first run is saved in forecast_test_first_run.csv. The second
+followed a data correction (charges under 0.1% of value). The models and the rule did not change.
 """
 
 import importlib
@@ -17,7 +20,7 @@ ch = importlib.import_module("09_choose_forecast")
 RESULT = fm.OUT / "forecast_test.csv"
 
 if RESULT.exists() and "--again" not in sys.argv:
-    sys.exit("The test year has already been opened. Add --again only to reproduce the same result.")
+    sys.exit("The test year has already been opened. Add --again only to reproduce the result or after a logged data correction.")
 
 choice = json.loads((fm.OUT / "forecast_choice.json").read_text(encoding="utf-8"))
 models = choice["baselines"] + sorted(set(choice["candidate"].values()))

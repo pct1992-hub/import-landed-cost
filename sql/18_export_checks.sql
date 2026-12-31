@@ -9,6 +9,7 @@
 \copy report.trap_06_duty_by_month TO 'data/processed/checks/trap_06_duty_by_month.csv' WITH (FORMAT csv, HEADER true)
 \copy report.trap_07_cutoffs TO 'data/processed/checks/trap_07_cutoffs.csv' WITH (FORMAT csv, HEADER true)
 \copy report.trap_08_missing TO 'data/processed/checks/trap_08_missing.csv' WITH (FORMAT csv, HEADER true)
+\copy (SELECT * FROM report.trap_08_charge_share ORDER BY step) TO 'data/processed/checks/trap_08_charge_share.csv' WITH (FORMAT csv, HEADER true)
 \copy report.trap_09_codes TO 'data/processed/checks/trap_09_codes.csv' WITH (FORMAT csv, HEADER true)
 \copy report.trap_10_years TO 'data/processed/checks/trap_10_years.csv' WITH (FORMAT csv, HEADER true)
 \copy report.trap_11_revisions TO 'data/processed/checks/trap_11_revisions.csv' WITH (FORMAT csv, HEADER true)

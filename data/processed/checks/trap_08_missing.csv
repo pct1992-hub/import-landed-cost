@@ -1,8 +1,10 @@
 method,status,lines,value,weight_kg
-Air,Kept,23627,15691496299,537069454
+Air,Placeholder charges,1946,95135750,4183614
+Ocean,Placeholder charges,8627,616312266,179101255
+Air,Kept,23125,15609216333,533855381
 Air,Missing weight,2,9384,0
-Ocean,Kept,141507,345749334262,108445856297
+Ocean,Kept,136444,345154156515,108277523658
 Air,Charges reported as zero,560,2911659,521401
-Air,Below minimum size,24798,259615234,15552603
+Air,Below minimum size,23354,246759450,14583062
 Ocean,Charges reported as zero,794,37322835,5331546
-Ocean,Below minimum size,31018,196344783,86523811
+Ocean,Below minimum size,27454,175210264,75755195

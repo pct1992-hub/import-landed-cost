@@ -13,6 +13,7 @@ FROM raw.imports_monthly r JOIN clean.products p ON p.hs4 = left(r.hs6, 4)
 WHERE greatest(gen_val, gen_cha, air_val, air_wgt, air_cha, ves_val, ves_wgt, ves_cha,
                cnt_val, cnt_wgt, cnt_cha, con_val, con_cha, dut_val, cal_dut) > 0;
 
+-- Placeholder charges are under 0.1% of value, usually $1 to $5 (see file 12).
 -- 1509V joins the four virgin olive oil codes, which changed in 2022 (trap 9).
 CREATE TABLE clean.freight AS
 WITH lines AS (
@@ -27,6 +28,7 @@ SELECT *,
        CASE WHEN method = 'Truck, Rail, and Other' THEN 'No weight: share of value only'
             WHEN weight_kg = 0 THEN 'Missing weight'
             WHEN charges = 0 THEN 'Charges reported as zero'
+            WHEN charges * 1000 < value THEN 'Placeholder charges'
             WHEN weight_kg < 1000 OR value < 10000 THEN 'Below minimum size'
             ELSE 'Kept' END AS status
 FROM lines;

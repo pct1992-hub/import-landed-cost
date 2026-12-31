@@ -38,7 +38,7 @@ def test_baselines_match_a_hand_calculation():
 def test_series_count_matches_the_plan():
     active = fm.features(p, len(months) - 1, 1)["active"]
     air = index.get_level_values("method") == "Air"
-    assert (active & air).sum() == 136 and (active & ~air).sum() == 660
+    assert (active & air).sum() == 132 and (active & ~air).sum() == 633
 
 
 if __name__ == "__main__":

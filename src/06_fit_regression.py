@@ -114,7 +114,7 @@ def headline(m):
 lines = pd.read_csv(ROOT / "data" / "model" / "freight_lines.csv", dtype={"hs6": str, "cty_code": str})
 lines["year"] = lines.month.str[:4].astype(int)
 lines["cal_month"] = lines.month.str[5:7].astype(int)
-usable = lines[(lines.weight_kg > 0) & (lines.charges > 0)]
+usable = lines[(lines.weight_kg > 0) & (lines.charges > 0) & (lines.charges * 1000 >= lines.value)]
 kept = usable[usable.status == "Kept"]
 
 

@@ -27,6 +27,7 @@ for method, model in winners.items():
     assert x.low.notna().all() and x.errors.min() >= 100
     parts.append(x.assign(model=model, forecast=x[model], low_80=x[model] * np.exp(x.low), high_80=x[model] * np.exp(x.high)))
 out = pd.concat(parts)
+assert ((out.low_80 < out.forecast) & (out.forecast < out.high_80)).all(), "A range does not contain its forecast"
 dates = pd.date_range("2026-11-01", periods=12, freq="MS").strftime("%Y-%m")
 out["month"] = out.h.map(dict(zip(range(1, 13), dates)))
 banned = (out.cty_name == "CANADA") & out["product"].isin(["Wine", "Spirits"])

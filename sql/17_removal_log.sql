@@ -1,5 +1,5 @@
 -- 17. The Removal Log: What Each Step Takes Out
--- Steps 1 and 2 count downloaded rows. Steps 3 to 6 count lines, one per shipping method.
+-- Steps 1 and 2 count downloaded rows. Steps 3 to 7 count lines, one per shipping method.
 DROP TABLE IF EXISTS report.removal_log;
 CREATE TABLE report.removal_log AS
 WITH s AS (
@@ -11,8 +11,9 @@ WITH s AS (
     FROM (VALUES (3, 'No weight: share of value only', 'Truck, rail, and other: freight shown only as a share of value'),
                  (4, 'Missing weight', 'Value but no weight'),
                  (5, 'Charges reported as zero', 'Freight cannot really be free'),
-                 (6, 'Below minimum size', 'Under 1,000 kilograms or $10,000 in the month'),
-                 (7, 'Kept', 'Used for freight per kilogram')) x(step, removed, reason)
+                 (6, 'Placeholder charges', 'Charges under 0.1% of value, usually a few dollars'),
+                 (7, 'Below minimum size', 'Under 1,000 kilograms or $10,000 in the month'),
+                 (8, 'Kept', 'Used for freight per kilogram')) x(step, removed, reason)
     LEFT JOIN clean.freight f ON f.status = x.removed GROUP BY 1, 2, 3)
 SELECT *, round(100.0 * value_removed / (SELECT sum(value) FROM clean.freight), 3) AS pct_of_value FROM s ORDER BY step;
 SELECT * FROM report.removal_log;
