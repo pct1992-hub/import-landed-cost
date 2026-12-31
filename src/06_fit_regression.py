@@ -122,7 +122,7 @@ def cut(kg, value):
     return usable[(usable.weight_kg >= kg) & (usable.value >= value)]
 
 
-runs = {  # The last three are extra checks that are not in the plan.
+runs = {  # The last four are extra checks that are not in the plan.
     "Main": (kept, "product"),
     "Without 2021 and 2022": (kept[~kept.year.isin([2021, 2022])], "product"),
     "Minimum 500 Kg and $5,000": (cut(500, 5000), "product"),
@@ -132,6 +132,7 @@ runs = {  # The last three are extra checks that are not in the plan.
     "Extra: Weighted by Kilograms": (kept, "product"),
     "Extra: Ocean Lines Only": (kept[kept.method == "Ocean"], "product"),
     "Extra: Air Lines Only": (kept[kept.method == "Air"], "product"),
+    "Extra: Without Charges Under 0.5% of Value": (kept[kept.charges >= 0.005 * kept.value], "product"),
 }
 
 if __name__ == "__main__":

@@ -99,7 +99,7 @@ Any change after approval is added here with its date and reason.
   - The 80% ranges come from the last 12 months of errors before the test year, by method, size of series, and months ahead.
 - **December 31, 2026, decision 5, a data correction made after Part 1 was published and the test year was opened:**
   - Lines with charges under 0.1% of the goods' value are now left out. These charges are usually a few dollars on goods worth thousands, so they look like placeholders, not freight. They passed the rule that leaves out zero charges, and were found when some ocean forecasts came out near $0.
-  - The rule removes 10,573 lines. Of those, 5,565 met the minimum size: 3.4% of the lines used and 0.2% of their value. The cutoff sits where few lines fall: 5,036 lines are under 0.03% of value, but only 529 are between 0.03% and 0.1%. Part 1 gives similar results with a cutoff at 0.5%.
+  - The rule removes 10,573 lines. Of those, 5,565 met the minimum size: 3.4% of the lines used and 0.2% of their value. The cutoff sits where few lines fall: 5,036 lines are under 0.03% of value, but only 529 are between 0.03% and 0.1%. Part 1 gives similar results with a cutoff at 0.5%, which is now saved as an extra run.
   - Part 1 was rerun and its findings corrected. The findings list what changed.
   - Part 2 now covers 132 air combinations (98% of air value) and 633 ocean combinations (99.9% of ocean value).
   - The Part 2 comparison on months before the test year was rerun. It picked the same regression for each method, 8% better than the better baseline for air and 3% for ocean. The winning rule and range method did not change.

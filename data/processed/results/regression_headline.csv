@@ -45,3 +45,9 @@ Extra: Ocean Lines Only,Change in Freight per Kg for 10% More Value per Kg,3.755
 Extra: Ocean Lines Only,Change in Freight per Kg for Twice the Weight,-4.3323,-5.8892,-2.7497,136444,12,0.3671
 Extra: Air Lines Only,Change in Freight per Kg for 10% More Value per Kg,4.6142,3.6431,5.5945,23125,12,0.3436
 Extra: Air Lines Only,Change in Freight per Kg for Twice the Weight,-6.2103,-9.104,-3.2244,23125,12,0.3436
+Extra: Without Charges Under 0.5% of Value,Ocean: Change in Freight per Kg for 10% More Value per Kg,3.9991,3.4171,4.5845,156814,12,0.6383
+Extra: Without Charges Under 0.5% of Value,Air: Change in Freight per Kg for 10% More Value per Kg,4.1122,2.9099,5.3287,156814,12,0.6383
+Extra: Without Charges Under 0.5% of Value,Change in Freight per Kg for Twice the Weight,-4.8718,-6.3993,-3.3194,156814,12,0.6383
+Extra: Without Charges Under 0.5% of Value,"Air Compared With Ocean at $2 per Kg, Times",3.2697,2.2437,4.7649,156814,12,0.6383
+Extra: Without Charges Under 0.5% of Value,"Air Compared With Ocean at $5 per Kg, Times",3.3041,2.5416,4.2953,156814,12,0.6383
+Extra: Without Charges Under 0.5% of Value,"Air Compared With Ocean at $20 per Kg, Times",3.3567,2.7932,4.034,156814,12,0.6383

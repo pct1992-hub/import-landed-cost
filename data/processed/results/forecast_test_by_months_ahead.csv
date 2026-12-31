@@ -1,97 +1,97 @@
 method,h,model,error_per_kg,median_pct_error,forecasts
-Air,1,Last Three Months,0.5142,36.67628,1317
-Air,1,Same Month Last Year,0.68733,44.14972,1317
-Air,1,"Part 1 Regression, Adjusted to Each Series",0.54589,37.15616,1317
-Air,1,"Recent-Rate Regression, Weighted by Kilograms",0.47332,34.98278,1317
-Air,2,Last Three Months,0.54779,38.25001,1200
-Air,2,Same Month Last Year,0.68081,44.91248,1200
-Air,2,"Part 1 Regression, Adjusted to Each Series",0.58293,39.3389,1200
-Air,2,"Recent-Rate Regression, Weighted by Kilograms",0.48688,38.34341,1200
-Air,3,Last Three Months,0.56821,39.11154,1084
-Air,3,Same Month Last Year,0.66613,44.18438,1084
-Air,3,"Part 1 Regression, Adjusted to Each Series",0.59905,41.35489,1084
-Air,3,"Recent-Rate Regression, Weighted by Kilograms",0.49872,38.13585,1084
-Air,4,Last Three Months,0.58274,40.20943,969
-Air,4,Same Month Last Year,0.67862,44.11004,969
-Air,4,"Part 1 Regression, Adjusted to Each Series",0.61486,41.91814,969
-Air,4,"Recent-Rate Regression, Weighted by Kilograms",0.49895,39.13904,969
-Air,5,Last Three Months,0.60063,41.0933,859
-Air,5,Same Month Last Year,0.66853,43.75528,859
-Air,5,"Part 1 Regression, Adjusted to Each Series",0.64914,42.22677,859
-Air,5,"Recent-Rate Regression, Weighted by Kilograms",0.51675,40.45929,859
-Air,6,Last Three Months,0.63219,40.51735,756
-Air,6,Same Month Last Year,0.66946,43.73756,756
-Air,6,"Part 1 Regression, Adjusted to Each Series",0.6907,41.80869,756
-Air,6,"Recent-Rate Regression, Weighted by Kilograms",0.53297,40.23572,756
-Air,7,Last Three Months,0.66064,42.04066,650
-Air,7,Same Month Last Year,0.68963,45.20906,650
-Air,7,"Part 1 Regression, Adjusted to Each Series",0.69241,42.16406,650
-Air,7,"Recent-Rate Regression, Weighted by Kilograms",0.55486,41.27502,650
-Air,8,Last Three Months,0.6271,42.14293,546
-Air,8,Same Month Last Year,0.66834,45.34744,546
-Air,8,"Part 1 Regression, Adjusted to Each Series",0.68207,45.30027,546
-Air,8,"Recent-Rate Regression, Weighted by Kilograms",0.54843,40.26309,546
-Air,9,Last Three Months,0.58039,40.83392,438
-Air,9,Same Month Last Year,0.62154,41.64219,438
-Air,9,"Part 1 Regression, Adjusted to Each Series",0.62139,42.62116,438
-Air,9,"Recent-Rate Regression, Weighted by Kilograms",0.51409,38.07877,438
-Air,10,Last Three Months,0.51485,40.17751,328
-Air,10,Same Month Last Year,0.61726,42.78076,328
-Air,10,"Part 1 Regression, Adjusted to Each Series",0.55399,41.48607,328
-Air,10,"Recent-Rate Regression, Weighted by Kilograms",0.45697,39.92388,328
-Air,11,Last Three Months,0.52103,44.50071,223
-Air,11,Same Month Last Year,0.62073,46.20236,223
-Air,11,"Part 1 Regression, Adjusted to Each Series",0.54585,41.67327,223
-Air,11,"Recent-Rate Regression, Weighted by Kilograms",0.45012,39.32625,223
-Air,12,Last Three Months,0.47009,46.1076,114
-Air,12,Same Month Last Year,0.49487,44.77052,114
-Air,12,"Part 1 Regression, Adjusted to Each Series",0.52127,44.57028,114
-Air,12,"Recent-Rate Regression, Weighted by Kilograms",0.4099,42.77422,114
-Ocean,1,Last Three Months,0.01944,20.52224,7023
-Ocean,1,Same Month Last Year,0.0346,31.36258,7023
-Ocean,1,"Part 1 Regression, Adjusted to Each Series",0.02034,21.67793,7023
-Ocean,1,"Recent-Rate Regression, Weighted by Kilograms",0.01937,20.55582,7023
-Ocean,2,Last Three Months,0.02222,22.36717,6436
-Ocean,2,Same Month Last Year,0.03429,31.09599,6436
-Ocean,2,"Part 1 Regression, Adjusted to Each Series",0.02274,23.23226,6436
-Ocean,2,"Recent-Rate Regression, Weighted by Kilograms",0.02155,22.05462,6436
-Ocean,3,Last Three Months,0.02459,23.84544,5836
-Ocean,3,Same Month Last Year,0.03416,31.33847,5836
-Ocean,3,"Part 1 Regression, Adjusted to Each Series",0.02504,24.37282,5836
-Ocean,3,"Recent-Rate Regression, Weighted by Kilograms",0.02339,23.34406,5836
-Ocean,4,Last Three Months,0.02557,24.58573,5262
-Ocean,4,Same Month Last Year,0.03417,31.28377,5262
-Ocean,4,"Part 1 Regression, Adjusted to Each Series",0.02594,25.16091,5262
-Ocean,4,"Recent-Rate Regression, Weighted by Kilograms",0.02397,24.44492,5262
-Ocean,5,Last Three Months,0.02661,25.05253,4687
-Ocean,5,Same Month Last Year,0.03287,30.54649,4687
-Ocean,5,"Part 1 Regression, Adjusted to Each Series",0.02674,25.82397,4687
-Ocean,5,"Recent-Rate Regression, Weighted by Kilograms",0.02454,25.16877,4687
-Ocean,6,Last Three Months,0.02827,26.52275,4109
-Ocean,6,Same Month Last Year,0.03268,30.02187,4109
-Ocean,6,"Part 1 Regression, Adjusted to Each Series",0.02801,27.22248,4109
-Ocean,6,"Recent-Rate Regression, Weighted by Kilograms",0.02605,26.31649,4109
-Ocean,7,Last Three Months,0.02958,26.48864,3522
-Ocean,7,Same Month Last Year,0.03303,30.23185,3522
-Ocean,7,"Part 1 Regression, Adjusted to Each Series",0.02987,27.16659,3522
-Ocean,7,"Recent-Rate Regression, Weighted by Kilograms",0.02755,26.77442,3522
-Ocean,8,Last Three Months,0.03177,27.4569,2937
-Ocean,8,Same Month Last Year,0.03368,30.18953,2937
-Ocean,8,"Part 1 Regression, Adjusted to Each Series",0.03191,27.94115,2937
-Ocean,8,"Recent-Rate Regression, Weighted by Kilograms",0.02959,27.56447,2937
-Ocean,9,Last Three Months,0.03295,27.83488,2337
-Ocean,9,Same Month Last Year,0.03487,30.24304,2337
-Ocean,9,"Part 1 Regression, Adjusted to Each Series",0.03295,28.08701,2337
-Ocean,9,"Recent-Rate Regression, Weighted by Kilograms",0.03125,28.54559,2337
-Ocean,10,Last Three Months,0.03438,26.78005,1752
-Ocean,10,Same Month Last Year,0.03614,30.67515,1752
-Ocean,10,"Part 1 Regression, Adjusted to Each Series",0.03408,28.52354,1752
-Ocean,10,"Recent-Rate Regression, Weighted by Kilograms",0.03303,28.67017,1752
-Ocean,11,Last Three Months,0.03304,26.94433,1167
-Ocean,11,Same Month Last Year,0.03553,30.6078,1167
-Ocean,11,"Part 1 Regression, Adjusted to Each Series",0.03267,28.5985,1167
-Ocean,11,"Recent-Rate Regression, Weighted by Kilograms",0.0325,28.97484,1167
-Ocean,12,Last Three Months,0.03138,28.55131,582
-Ocean,12,Same Month Last Year,0.03695,30.5137,582
-Ocean,12,"Part 1 Regression, Adjusted to Each Series",0.03045,27.65803,582
-Ocean,12,"Recent-Rate Regression, Weighted by Kilograms",0.03191,28.93413,582
+Air,1,Last Three Months,0.51165,35.56655,1274
+Air,1,Same Month Last Year,0.6885,43.4931,1274
+Air,1,"Part 1 Regression, Adjusted to Each Series",0.53018,36.28852,1274
+Air,1,"Recent-Rate Regression, Weighted by Kilograms",0.47213,33.93619,1274
+Air,2,Last Three Months,0.54394,37.7891,1159
+Air,2,Same Month Last Year,0.6807,43.75528,1159
+Air,2,"Part 1 Regression, Adjusted to Each Series",0.5599,38.39964,1159
+Air,2,"Recent-Rate Regression, Weighted by Kilograms",0.48313,35.83349,1159
+Air,3,Last Three Months,0.56458,38.37346,1046
+Air,3,Same Month Last Year,0.66701,42.82855,1046
+Air,3,"Part 1 Regression, Adjusted to Each Series",0.57412,40.15694,1046
+Air,3,"Recent-Rate Regression, Weighted by Kilograms",0.4966,36.78869,1046
+Air,4,Last Three Months,0.58169,39.04597,937
+Air,4,Same Month Last Year,0.67989,42.79054,937
+Air,4,"Part 1 Regression, Adjusted to Each Series",0.58899,40.49792,937
+Air,4,"Recent-Rate Regression, Weighted by Kilograms",0.49734,38.38845,937
+Air,5,Last Three Months,0.60122,39.39942,831
+Air,5,Same Month Last Year,0.66963,42.79054,831
+Air,5,"Part 1 Regression, Adjusted to Each Series",0.62002,40.196,831
+Air,5,"Recent-Rate Regression, Weighted by Kilograms",0.51721,39.75365,831
+Air,6,Last Three Months,0.62832,39.70686,730
+Air,6,Same Month Last Year,0.67074,42.75929,730
+Air,6,"Part 1 Regression, Adjusted to Each Series",0.66068,41.28311,730
+Air,6,"Recent-Rate Regression, Weighted by Kilograms",0.52998,39.51845,730
+Air,7,Last Three Months,0.65723,41.3665,623
+Air,7,Same Month Last Year,0.69016,44.11004,623
+Air,7,"Part 1 Regression, Adjusted to Each Series",0.67141,41.55285,623
+Air,7,"Recent-Rate Regression, Weighted by Kilograms",0.55379,38.62901,623
+Air,8,Last Three Months,0.6234,40.02186,522
+Air,8,Same Month Last Year,0.66868,44.27885,522
+Air,8,"Part 1 Regression, Adjusted to Each Series",0.6444,42.32559,522
+Air,8,"Recent-Rate Regression, Weighted by Kilograms",0.54501,38.46065,522
+Air,9,Last Three Months,0.57591,38.83139,419
+Air,9,Same Month Last Year,0.6186,41.09519,419
+Air,9,"Part 1 Regression, Adjusted to Each Series",0.59039,40.22315,419
+Air,9,"Recent-Rate Regression, Weighted by Kilograms",0.50545,37.72128,419
+Air,10,Last Three Months,0.51556,40.25524,314
+Air,10,Same Month Last Year,0.61619,42.51745,314
+Air,10,"Part 1 Regression, Adjusted to Each Series",0.5508,40.73683,314
+Air,10,"Recent-Rate Regression, Weighted by Kilograms",0.45289,38.89969,314
+Air,11,Last Three Months,0.51997,43.06776,215
+Air,11,Same Month Last Year,0.61948,46.20236,215
+Air,11,"Part 1 Regression, Adjusted to Each Series",0.53547,39.61125,215
+Air,11,"Recent-Rate Regression, Weighted by Kilograms",0.44186,39.99358,215
+Air,12,Last Three Months,0.45967,45.60137,109
+Air,12,Same Month Last Year,0.48664,45.96951,109
+Air,12,"Part 1 Regression, Adjusted to Each Series",0.48633,42.67231,109
+Air,12,"Recent-Rate Regression, Weighted by Kilograms",0.4007,44.28411,109
+Ocean,1,Last Three Months,0.01936,19.33973,6726
+Ocean,1,Same Month Last Year,0.03444,29.00901,6726
+Ocean,1,"Part 1 Regression, Adjusted to Each Series",0.01953,19.98797,6726
+Ocean,1,"Recent-Rate Regression, Weighted by Kilograms",0.01931,19.33591,6726
+Ocean,2,Last Three Months,0.02216,20.99976,6171
+Ocean,2,Same Month Last Year,0.03412,28.79876,6171
+Ocean,2,"Part 1 Regression, Adjusted to Each Series",0.02169,21.05799,6171
+Ocean,2,"Recent-Rate Regression, Weighted by Kilograms",0.02157,20.64818,6171
+Ocean,3,Last Three Months,0.02448,22.37053,5595
+Ocean,3,Same Month Last Year,0.03399,29.13613,5595
+Ocean,3,"Part 1 Regression, Adjusted to Each Series",0.02403,22.49927,5595
+Ocean,3,"Recent-Rate Regression, Weighted by Kilograms",0.02342,22.11972,5595
+Ocean,4,Last Three Months,0.02545,23.19429,5047
+Ocean,4,Same Month Last Year,0.03399,29.14398,5047
+Ocean,4,"Part 1 Regression, Adjusted to Each Series",0.02492,23.01862,5047
+Ocean,4,"Recent-Rate Regression, Weighted by Kilograms",0.02402,23.00007,5047
+Ocean,5,Last Three Months,0.02647,23.80286,4501
+Ocean,5,Same Month Last Year,0.03268,28.4735,4501
+Ocean,5,"Part 1 Regression, Adjusted to Each Series",0.02572,24.17115,4501
+Ocean,5,"Recent-Rate Regression, Weighted by Kilograms",0.02478,23.52091,4501
+Ocean,6,Last Three Months,0.02814,25.00269,3941
+Ocean,6,Same Month Last Year,0.03248,27.99177,3941
+Ocean,6,"Part 1 Regression, Adjusted to Each Series",0.02726,25.35873,3941
+Ocean,6,"Recent-Rate Regression, Weighted by Kilograms",0.02615,24.69068,3941
+Ocean,7,Last Three Months,0.02943,25.02221,3383
+Ocean,7,Same Month Last Year,0.03285,28.31651,3383
+Ocean,7,"Part 1 Regression, Adjusted to Each Series",0.02908,25.62141,3383
+Ocean,7,"Recent-Rate Regression, Weighted by Kilograms",0.02755,25.19843,3383
+Ocean,8,Last Three Months,0.03163,26.32233,2826
+Ocean,8,Same Month Last Year,0.03346,28.31375,2826
+Ocean,8,"Part 1 Regression, Adjusted to Each Series",0.0314,26.19161,2826
+Ocean,8,"Recent-Rate Regression, Weighted by Kilograms",0.02968,26.25169,2826
+Ocean,9,Last Three Months,0.03293,26.0373,2248
+Ocean,9,Same Month Last Year,0.03467,28.20218,2248
+Ocean,9,"Part 1 Regression, Adjusted to Each Series",0.03301,26.47344,2248
+Ocean,9,"Recent-Rate Regression, Weighted by Kilograms",0.03134,26.69839,2248
+Ocean,10,Last Three Months,0.03436,25.95363,1687
+Ocean,10,Same Month Last Year,0.03593,28.67678,1687
+Ocean,10,"Part 1 Regression, Adjusted to Each Series",0.03377,25.81437,1687
+Ocean,10,"Recent-Rate Regression, Weighted by Kilograms",0.0332,27.1832,1687
+Ocean,11,Last Three Months,0.03306,26.05511,1123
+Ocean,11,Same Month Last Year,0.03548,28.93498,1123
+Ocean,11,"Part 1 Regression, Adjusted to Each Series",0.03236,26.76069,1123
+Ocean,11,"Recent-Rate Regression, Weighted by Kilograms",0.03262,27.49777,1123
+Ocean,12,Last Three Months,0.03132,27.69235,564
+Ocean,12,Same Month Last Year,0.03691,29.22655,564
+Ocean,12,"Part 1 Regression, Adjusted to Each Series",0.0308,26.82459,564
+Ocean,12,"Recent-Rate Regression, Weighted by Kilograms",0.03213,27.79333,564
